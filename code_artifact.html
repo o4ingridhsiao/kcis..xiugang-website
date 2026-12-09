@@ -1,0 +1,1881 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>康橋國際學校 秀岡校區 | Kang Chiao International School — Xiugang Campus</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            kcisNavy: '#183868',
+            kcisNavyDeep: '#0F2547',
+            kcisNavyLight: '#234C87',
+            kcisCrimson: '#C41E2E',
+            kcisCrimsonDeep: '#9B1522',
+            kcisCrimsonSoft: '#FDF1F2',
+            kcisGold: '#D4A024',
+            kcisGoldLight: '#E8B93F',
+            kcisGoldSoft: '#FCF7E8',
+            kcisBg: '#F6F8FB',
+          },
+          fontFamily: {
+            sans: ['Inter', '"Noto Sans TC"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans TC', sans-serif;
+      background-color: #F6F8FB;
+      color: #1E293B;
+    }
+    /* Accessibility High Contrast Mode */
+    body.high-contrast {
+      filter: contrast(1.25);
+    }
+    body.font-lg {
+      font-size: 112%;
+    }
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F6F8FB;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #94A3B8;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #183868;
+    }
+    /* Gold Accent Bar under Section Headings */
+    .gold-accent-bar {
+      width: 64px;
+      height: 4px;
+      background: linear-gradient(90deg, #D4A024, #E8B93F);
+      border-radius: 9999px;
+      margin: 0.75rem auto 0;
+    }
+    /* Interactive Map Pin Pulse */
+    @keyframes pinPulse {
+      0% { transform: scale(1); opacity: 0.85; }
+      70% { transform: scale(1.6); opacity: 0; }
+      100% { transform: scale(1.6); opacity: 0; }
+    }
+    .pin-pulse {
+      animation: pinPulse 2.2s infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    /* Subtle glass effect */
+    .glass-panel {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-kcisGold/30 selection:text-kcisNavy">
+
+  <!-- =====================================================================
+       TOP UTILITY BAR: Cross-Campus Switcher, G.R.E.A.T., Accessibility, Lang
+       ===================================================================== -->
+  <div class="bg-kcisNavyDeep text-slate-200 text-xs border-b border-kcisGold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <!-- Cross-Campus Quick Switcher -->
+      <div class="flex items-center gap-3">
+        <div class="relative group">
+          <button id="campusDropdownBtn" class="flex items-center gap-1.5 font-medium text-white hover:text-kcisGoldLight transition py-1">
+            <i class="fa-solid fa-school text-kcisGold"></i>
+            <span data-i18n="campus_active">秀岡校區 Xiugang (G7–G12)</span>
+            <i class="fa-solid fa-chevron-down text-[10px] opacity-75"></i>
+          </button>
+          <div id="campusDropdownMenu" class="hidden absolute left-0 top-full mt-1 w-56 bg-white text-slate-800 rounded-xl shadow-xl border border-slate-200 py-1.5 z-50">
+            <a href="#top" class="flex items-center justify-between px-4 py-2 text-xs font-bold bg-kcisCrimsonSoft text-kcisCrimson">
+              <span data-i18n="campus_xg">秀岡校區 Xiugang</span>
+              <span class="px-1.5 py-0.5 rounded bg-kcisCrimson text-white text-[10px]">Active</span>
+            </a>
+            <a href="https://www.kcis.ntpc.edu.tw/" target="_blank" class="block px-4 py-2 text-xs hover:bg-slate-50 transition" data-i18n="campus_qs">青山校區 Qingshan (K–G6)</a>
+            <a href="https://www.kcis.ntpc.edu.tw/" target="_blank" class="block px-4 py-2 text-xs hover:bg-slate-50 transition" data-i18n="campus_lk">林口校區 Linkou (K–G12)</a>
+            <a href="https://www.kcis.hc.edu.tw/" target="_blank" class="block px-4 py-2 text-xs hover:bg-slate-50 transition" data-i18n="campus_hc">新竹校區 Hsinchu (K–G9)</a>
+            <a href="https://www.kcis.ntpc.edu.tw/" target="_blank" class="block px-4 py-2 text-xs hover:bg-slate-50 transition" data-i18n="campus_kh">康軒校區 Kang Hsuan</a>
+          </div>
+        </div>
+        <span class="hidden md:inline-block text-white/30">|</span>
+        <span class="hidden md:inline-flex items-center gap-1.5 text-kcisGoldLight font-semibold tracking-wide">
+          <i class="fa-solid fa-award"></i>
+          <span>G.R.E.A.T.</span>
+          <span class="text-slate-300 font-normal" data-i18n="great_short">Global · Responsible · Enthusiastic · Adventurous · Thoughtful</span>
+        </span>
+      </div>
+
+      <!-- Right Controls: Accessibility & Bilingual Switcher -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button id="fontToggleBtn" title="Toggle Font Size" class="px-2 py-1 rounded-md hover:bg-white/10 transition flex items-center gap-1">
+          <i class="fa-solid fa-text-height text-kcisGold"></i>
+          <span class="hidden sm:inline" data-i18n="a11y_font">字體大小</span>
+        </button>
+        <button id="contrastToggleBtn" title="Toggle High Contrast" class="px-2 py-1 rounded-md hover:bg-white/10 transition flex items-center gap-1">
+          <i class="fa-solid fa-circle-half-stroke text-kcisGold"></i>
+          <span class="hidden sm:inline" data-i18n="a11y_contrast">高對比</span>
+        </button>
+        <div class="h-3.5 w-px bg-white/20"></div>
+        <!-- Bilingual Switcher -->
+        <div class="inline-flex rounded-lg bg-white/10 p-0.5 border border-white/10">
+          <button id="langZhBtn" class="px-2.5 py-0.5 rounded-md font-bold transition bg-kcisGold text-kcisNavyDeep">繁中</button>
+          <button id="langEnBtn" class="px-2.5 py-0.5 rounded-md font-bold transition text-white hover:text-kcisGoldLight">EN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MAIN STICKY NAVIGATION HEADER
+       ===================================================================== -->
+  <header id="top" class="sticky top-0 z-40 glass-panel border-b-2 border-kcisGold/40 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20 gap-4">
+        <!-- Brand Logo with Uploaded School Crest Image -->
+        <a href="#top" class="flex items-center gap-3 shrink-0 group">
+          <img
+            src="Screenshot 2026-12-09 at 8.47.39 AM.jpg"
+            alt="康橋國際學校校徽 KCIS Crest"
+            class="w-11 h-11 lg:w-12 lg:h-12 shrink-0 object-contain rounded-full bg-white/95 p-0.5 drop-shadow-sm group-hover:scale-105 transition"
+            onerror="this.onerror=null;this.src='https://placehold.co/96x96/183868/D4A024?text=KCIS';"
+          />
+          <div class="leading-tight">
+            <div class="font-extrabold text-kcisNavy text-base lg:text-lg tracking-tight" data-i18n="brand_title">康橋國際學校 秀岡校區</div>
+            <div class="text-[11px] font-bold text-kcisCrimson tracking-wider uppercase" data-i18n="brand_sub">KCIS Xiugang Campus · G7–G12</div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden xl:flex items-center gap-1 text-sm font-semibold text-slate-700">
+          <a href="#academics" class="px-3 py-2 rounded-lg hover:bg-kcisNavy/5 hover:text-kcisNavy transition" data-i18n="nav_academics">雙軌學制與課程</a>
+          <a href="#signature" class="px-3 py-2 rounded-lg hover:bg-kcisNavy/5 hover:text-kcisNavy transition" data-i18n="nav_signature">築夢與特色</a>
+          <a href="#campus-life" class="px-3 py-2 rounded-lg hover:bg-kcisNavy/5 hover:text-kcisNavy transition" data-i18n="nav_campus">校園地圖與住宿</a>
+          <a href="#admissions" class="px-3 py-2 rounded-lg hover:bg-kcisNavy/5 hover:text-kcisNavy transition" data-i18n="nav_admissions">招生與報名</a>
+          <a href="#portal" class="px-3 py-2 rounded-lg hover:bg-kcisCrimsonSoft text-kcisCrimson font-bold transition flex items-center gap-1.5">
+            <i class="fa-solid fa-table-cells"></i>
+            <span data-i18n="nav_portal">校內單一入口</span>
+          </a>
+        </nav>
+
+        <!-- Header Search + Crimson Primary CTA + Mobile Menu -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button id="openSearchModalBtn" class="flex items-center gap-2 px-3 py-2 rounded-xl bg-kcisBg hover:bg-slate-200/80 text-slate-600 text-xs sm:text-sm font-medium transition border border-slate-200">
+            <i class="fa-solid fa-magnifying-glass text-kcisNavy"></i>
+            <span class="hidden sm:inline" data-i18n="nav_search_btn">家長快速搜尋...</span>
+            <kbd class="hidden md:inline-block px-1.5 py-0.5 text-[10px] font-bold bg-white rounded border border-slate-300 text-slate-500">⌘K</kbd>
+          </button>
+          <a href="#booking-form" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-kcisCrimson hover:bg-kcisCrimsonDeep text-white text-xs sm:text-sm font-bold shadow-sm transition">
+            <i class="fa-regular fa-calendar-check text-kcisGoldLight"></i>
+            <span data-i18n="nav_book">預約說明會</span>
+          </a>
+          <button id="mobileMenuBtn" class="xl:hidden p-2.5 rounded-xl bg-kcisBg text-kcisNavy hover:bg-slate-200 transition" aria-label="Menu">
+            <i class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden xl:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-1 shadow-lg">
+      <a href="#academics" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100" data-i18n="nav_academics">雙軌學制與課程</a>
+      <a href="#signature" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100" data-i18n="nav_signature">築夢與特色</a>
+      <a href="#campus-life" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100" data-i18n="nav_campus">校園地圖與住宿</a>
+      <a href="#admissions" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100" data-i18n="nav_admissions">招生與報名</a>
+      <a href="#portal" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-kcisCrimson hover:bg-kcisCrimsonSoft" data-i18n="nav_portal">校內單一入口 (Portal)</a>
+      <a href="#booking-form" class="mobile-nav-link block mt-2 text-center px-4 py-2.5 rounded-xl bg-kcisCrimson text-white font-bold" data-i18n="nav_book">預約入學說明會</a>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       HERO SECTION & GLOBAL PARENT SEARCH
+       ===================================================================== -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-kcisNavyDeep via-kcisNavy to-kcisNavyLight text-white border-b-4 border-kcisGold">
+    <!-- Real Xiugang Campus Background Photo with Deep Royal Blue Overlay -->
+    <div class="absolute inset-0 pointer-events-none select-none">
+      <img
+        src="https://i.ytimg.com/vi/de8kMMUthD4/hqdefault.jpg"
+        alt="康橋國際學校秀岡校區山林校園實景"
+        class="w-full h-full object-cover opacity-20 mix-blend-luminosity scale-105"
+        onerror="this.style.display='none';"
+      />
+      <div class="absolute inset-0 bg-gradient-to-br from-kcisNavyDeep/95 via-kcisNavy/85 to-kcisNavyLight/85"></div>
+    </div>
+
+    <!-- Subtle School Crest Background Watermark -->
+    <div class="absolute right-[-60px] top-[-40px] w-[420px] h-[420px] opacity-[0.08] pointer-events-none select-none">
+      <img
+        src="Screenshot 2026-12-09 at 8.47.39 AM.jpg"
+        alt=""
+        aria-hidden="true"
+        class="w-full h-full object-contain rounded-full"
+        onerror="this.style.display='none';"
+      />
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <!-- Hero Left Copy -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-kcisCrimson/90 border border-kcisGold/50 text-white text-xs font-bold tracking-wide shadow-sm">
+            <i class="fa-solid fa-mountain-sun text-kcisGoldLight"></i>
+            <span data-i18n="hero_badge">新店華城山林住宿型校區 · 招收七至十二年級 (G7–G12)</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight">
+            <span data-i18n="hero_h1_line1">康橋國際學校 秀岡校區</span>
+            <span class="block text-kcisGoldLight text-xl sm:text-2xl lg:text-3xl font-bold mt-2" data-i18n="hero_h1_line2">Kang Chiao International School — Xiugang Campus</span>
+          </h1>
+
+          <!-- G.R.E.A.T. Gold Badges -->
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-lg bg-kcisGold/15 border border-kcisGold/40 text-kcisGoldLight text-xs font-extrabold">Global</span>
+            <span class="px-2.5 py-1 rounded-lg bg-kcisGold/15 border border-kcisGold/40 text-kcisGoldLight text-xs font-extrabold">Responsible</span>
+            <span class="px-2.5 py-1 rounded-lg bg-kcisGold/15 border border-kcisGold/40 text-kcisGoldLight text-xs font-extrabold">Enthusiastic</span>
+            <span class="px-2.5 py-1 rounded-lg bg-kcisGold/15 border border-kcisGold/40 text-kcisGoldLight text-xs font-extrabold">Adventurous</span>
+            <span class="px-2.5 py-1 rounded-lg bg-kcisGold/15 border border-kcisGold/40 text-kcisGoldLight text-xs font-extrabold">Thoughtful</span>
+          </div>
+
+          <p class="text-slate-200 text-base sm:text-lg max-w-2xl leading-relaxed" data-i18n="hero_tagline">
+            培育具國際競爭力的社會菁英，許孩子一個美麗的未來 — Kang Chiao Brings Me the World.
+          </p>
+
+          <!-- Prominent Global Parent Search Bar -->
+          <div class="relative max-w-2xl">
+            <div class="flex items-center bg-white rounded-2xl p-1.5 shadow-2xl border-2 border-kcisGold/60 focus-within:border-kcisGold transition">
+              <div class="pl-3.5 pr-2 text-kcisNavy">
+                <i class="fa-solid fa-magnifying-glass text-lg"></i>
+              </div>
+              <input
+                id="heroSearchInput"
+                type="text"
+                autocomplete="off"
+                class="w-full py-2.5 px-2 text-slate-800 placeholder-slate-400 text-sm sm:text-base focus:outline-none bg-transparent"
+                placeholder="家長搜尋：輸入 IB、AP、宿舍、交通車、獎學金、校規、教材、合歡山、ManageBac..."
+              />
+              <button id="heroSearchClear" class="hidden px-2 text-slate-400 hover:text-slate-600">
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </div>
+            <!-- Instant Search Dropdown Results -->
+            <div id="heroSearchResults" class="hidden absolute left-0 right-0 top-full mt-2 bg-white text-slate-800 rounded-2xl shadow-2xl border border-slate-200 max-h-80 overflow-y-auto z-30 divide-y divide-slate-100"></div>
+            <!-- Quick Tag Chips -->
+            <div class="flex flex-wrap items-center gap-1.5 mt-2.5 text-xs text-slate-300">
+              <span data-i18n="search_hot">熱門搜尋：</span>
+              <button class="quick-search-chip px-2.5 py-0.5 rounded-full bg-white/10 hover:bg-kcisGold hover:text-kcisNavyDeep transition" data-query="IB">IB / AP</button>
+              <button class="quick-search-chip px-2.5 py-0.5 rounded-full bg-white/10 hover:bg-kcisGold hover:text-kcisNavyDeep transition" data-query="宿舍" data-i18n="chip_dorm">宿舍生活</button>
+              <button class="quick-search-chip px-2.5 py-0.5 rounded-full bg-white/10 hover:bg-kcisGold hover:text-kcisNavyDeep transition" data-query="交通車" data-i18n="chip_bus">交通車</button>
+              <button class="quick-search-chip px-2.5 py-0.5 rounded-full bg-white/10 hover:bg-kcisGold hover:text-kcisNavyDeep transition" data-query="教材" data-i18n="chip_textbook">上課教材</button>
+              <button class="quick-search-chip px-2.5 py-0.5 rounded-full bg-white/10 hover:bg-kcisGold hover:text-kcisNavyDeep transition" data-query="校規" data-i18n="chip_rules">簡單校規</button>
+              <button class="quick-search-chip px-2.5 py-0.5 rounded-full bg-white/10 hover:bg-kcisGold hover:text-kcisNavyDeep transition" data-query="獎學金" data-i18n="chip_scholar">獎學金</button>
+            </div>
+          </div>
+
+          <!-- Primary CTA Buttons (Crimson Primary + Gold/White Secondary) -->
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#booking-form" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-kcisCrimson hover:bg-kcisCrimsonDeep text-white font-extrabold text-sm shadow-lg border border-white/15 transition">
+              <i class="fa-regular fa-calendar-check text-kcisGoldLight"></i>
+              <span data-i18n="cta_book">預約入學說明會</span>
+            </a>
+            <a href="#portal" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-kcisGold hover:bg-kcisGoldLight text-kcisNavyDeep font-extrabold text-sm shadow-md transition">
+              <i class="fa-solid fa-table-cells"></i>
+              <span data-i18n="cta_portal">校內單一入口 Portal</span>
+            </a>
+            <a href="#campus-map-section" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm border border-white/25 backdrop-blur transition">
+              <i class="fa-solid fa-map-location-dot text-kcisGoldLight"></i>
+              <span data-i18n="cta_map">互動校園地圖</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right Key Stats Card (Gold-Rimmed Academic Prestige) -->
+        <div class="lg:col-span-5 space-y-4">
+          <!-- Clickable Real Campus Film Preview Card -->
+          <button
+            type="button"
+            onclick="openMediaModal({ type: 'video', videoId: 'de8kMMUthD4', img: 'https://i.ytimg.com/vi/de8kMMUthD4/hqdefault.jpg', title: currentLang === 'zh' ? '秀岡校區 4.5 公頃山林校園與歐式建築實景導覽' : 'Xiugang 4.5ha Mountain Campus & European Architecture Tour' })"
+            class="group relative w-full rounded-3xl overflow-hidden border-2 border-kcisGold/60 shadow-2xl text-left block focus:outline-none"
+          >
+            <img
+              src="https://i.ytimg.com/vi/de8kMMUthD4/hqdefault.jpg"
+              alt="康橋國際學校秀岡校區實景導覽"
+              class="w-full h-44 sm:h-48 object-cover group-hover:scale-105 transition duration-500"
+              onerror="this.onerror=null;this.src='https://placehold.co/640x360/183868/D4A024?text=KCIS+Xiugang+Campus';"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-kcisNavyDeep/90 via-kcisNavyDeep/30 to-transparent"></div>
+            <div class="absolute inset-0 flex items-center justify-center">
+              <span class="w-14 h-14 rounded-full bg-kcisCrimson group-hover:bg-kcisCrimsonDeep text-white flex items-center justify-center shadow-xl border-2 border-kcisGoldLight group-hover:scale-110 transition">
+                <i class="fa-solid fa-play text-lg ml-1"></i>
+              </span>
+            </div>
+            <div class="absolute bottom-3 left-4 right-4 flex items-center justify-between gap-2">
+              <div>
+                <div class="text-[11px] font-extrabold uppercase tracking-wider text-kcisGoldLight" data-i18n="hero_film_kicker">Campus Film · 實景空拍</div>
+                <div class="text-sm font-extrabold text-white" data-i18n="hero_film_title">校園實景導覽 / Campus Film</div>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-kcisCrimson text-white text-[11px] font-bold shrink-0">
+                <i class="fa-brands fa-youtube mr-1"></i>HD
+              </span>
+            </div>
+          </button>
+
+          <div class="bg-kcisNavyDeep/70 backdrop-blur-md border-2 border-kcisGold/45 rounded-3xl p-6 sm:p-7 shadow-2xl space-y-5">
+            <div class="flex items-center justify-between border-b border-kcisGold/25 pb-4">
+              <div>
+                <div class="text-xs uppercase tracking-widest text-kcisGoldLight font-bold" data-i18n="stats_kicker">Xiugang Highlights</div>
+                <div class="text-lg font-extrabold text-white" data-i18n="stats_title">秀岡校區核心優勢</div>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-kcisGold text-kcisNavyDeep text-xs font-extrabold">WASC Certified</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-white/5 rounded-2xl p-4 border border-kcisGold/20">
+                <div class="text-2xl sm:text-3xl font-black text-kcisGoldLight">G7–G12</div>
+                <div class="text-xs text-slate-200 mt-1 font-medium" data-i18n="stat_grades">國高中六年一貫雙軌學制</div>
+              </div>
+              <div class="bg-white/5 rounded-2xl p-4 border border-kcisGold/20">
+                <div class="text-2xl sm:text-3xl font-black text-kcisGoldLight">WASC</div>
+                <div class="text-xs text-slate-200 mt-1 font-medium" data-i18n="stat_wasc">美國西部學校協會認證</div>
+              </div>
+              <div class="bg-white/5 rounded-2xl p-4 border border-kcisGold/20">
+                <div class="text-xl sm:text-2xl font-black text-kcisGoldLight">AP·SAT·ACT</div>
+                <div class="text-xs text-slate-200 mt-1 font-medium" data-i18n="stat_test">官方授權考場與 IB 認證</div>
+              </div>
+              <div class="bg-white/5 rounded-2xl p-4 border border-kcisGold/20">
+                <div class="text-2xl sm:text-3xl font-black text-kcisGoldLight">1.8 ha</div>
+                <div class="text-xs text-slate-200 mt-1 font-medium" data-i18n="stat_farm">山林田園教學與住宿校園</div>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between text-xs text-slate-300 pt-1">
+              <span><i class="fa-solid fa-location-dot text-kcisCrimson mr-1.5"></i><span data-i18n="stat_loc">新北市新店區華城路800號 (海拔500m)</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 1: DUAL-TRACK ACADEMICS, CURRICULUM, TEXTBOOKS, RULES & COLLEGE
+       ===================================================================== -->
+  <section id="academics" class="py-16 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <span class="inline-block px-3 py-1 rounded-full bg-kcisCrimsonSoft text-kcisCrimson text-xs font-extrabold tracking-wider uppercase mb-3" data-i18n="sec1_badge">Academic Excellence</span>
+      <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-kcisNavy" data-i18n="sec1_title">雙軌學制與國際課程導覽</h2>
+      <div class="gold-accent-bar"></div>
+      <p class="text-slate-600 mt-4 text-sm sm:text-base" data-i18n="sec1_desc">清晰對照中學部（雙語班）與國際部（留學班），完整透明呈現課程比例、上課教材、上課制度、簡單校規與海內外頂尖升學榜單。</p>
+    </div>
+
+    <!-- 1A. Dual-Track Comparison Matrix -->
+    <div class="bg-white rounded-3xl shadow-sm border border-slate-200 overflow-hidden mb-10">
+      <div class="bg-kcisNavy text-white px-6 py-4 flex flex-wrap items-center justify-between gap-2 border-b-2 border-kcisGold">
+        <h3 class="font-bold text-base sm:text-lg flex items-center gap-2">
+          <i class="fa-solid fa-code-branch text-kcisGoldLight"></i>
+          <span data-i18n="track_matrix_title">學部明確分流對照表（中學部 vs. 國際部）</span>
+        </h3>
+        <span class="text-xs text-kcisGoldLight font-semibold" data-i18n="track_matrix_sub">G7–G12 適性分流 · 完整直升機制</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="bg-kcisBg border-b border-slate-200 text-kcisNavy">
+              <th class="p-4 font-extrabold w-1/5" data-i18n="th_item">比較項目</th>
+              <th class="p-4 font-extrabold w-2/5 bg-kcisNavy/5 text-kcisNavy">
+                <i class="fa-solid fa-book-open mr-1.5 text-kcisCrimson"></i><span data-i18n="th_bilingual">中學部（雙語班 Bilingual Division）</span>
+              </th>
+              <th class="p-4 font-extrabold w-2/5 bg-kcisGoldSoft text-kcisNavy">
+                <i class="fa-solid fa-earth-americas mr-1.5 text-kcisGold"></i><span data-i18n="th_intl">國際部（留學班 International Division）</span>
+              </th>
+            </tr>
+          </thead>
+          <tbody id="dualTrackTableBody" class="divide-y divide-slate-200">
+            <!-- Dynamically populated by JS for full bilingual support -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- 1B. International Curriculum & Accreditation Map (IB vs AP) -->
+    <div class="grid lg:grid-cols-12 gap-6 mb-10">
+      <div class="lg:col-span-8 bg-white rounded-3xl shadow-sm border border-slate-200 p-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <h3 class="text-lg font-extrabold text-kcisNavy flex items-center gap-2">
+            <i class="fa-solid fa-compass text-kcisGold"></i>
+            <span data-i18n="intl_curr_title">國際課程地圖（IB 與 美高 AP）</span>
+          </h3>
+          <div class="inline-flex rounded-xl bg-kcisBg p-1 text-xs font-bold border border-slate-200">
+            <button id="currTabIB" class="curr-tab px-4 py-1.5 rounded-lg bg-kcisCrimson text-white transition">IB (MYP / DP)</button>
+            <button id="currTabAP" class="curr-tab px-4 py-1.5 rounded-lg text-slate-600 hover:text-kcisNavy transition">AP / AP Capstone</button>
+          </div>
+        </div>
+        <div id="currContentBox" class="space-y-4">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- Accreditation & Official Test Center Card -->
+      <div class="lg:col-span-4 bg-gradient-to-br from-kcisNavyDeep to-kcisNavy text-white rounded-3xl p-6 shadow-md border-2 border-kcisGold/40 flex flex-col justify-between">
+        <div>
+          <span class="inline-block px-2.5 py-1 rounded-lg bg-kcisGold text-kcisNavyDeep text-xs font-extrabold mb-3" data-i18n="accred_badge">國際權威認證</span>
+          <h3 class="text-xl font-extrabold mb-3" data-i18n="accred_title">WASC 認證與官方考場</h3>
+          <p class="text-xs sm:text-sm text-slate-200 leading-relaxed mb-5" data-i18n="accred_desc">
+            秀岡校區通過美國西部學校協會（WASC）認證，同時為台灣少數具備多項國際標準化測驗的校內官方考場，學生免奔波即可在熟悉環境應試。
+          </p>
+        </div>
+        <div class="grid grid-cols-2 gap-2.5 text-center text-xs font-extrabold">
+          <div class="bg-white/10 rounded-xl p-3 border border-kcisGold/30">
+            <div class="text-kcisGoldLight text-base">WASC</div>
+            <div class="text-[11px] font-normal text-slate-200" data-i18n="cert_wasc">國際學校認證</div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-3 border border-kcisGold/30">
+            <div class="text-kcisGoldLight text-base">IB World</div>
+            <div class="text-[11px] font-normal text-slate-200">MYP & DP</div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-3 border border-kcisGold/30">
+            <div class="text-kcisGoldLight text-base">AP / SAT</div>
+            <div class="text-[11px] font-normal text-slate-200" data-i18n="cert_official">官方授權考場</div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-3 border border-kcisGold/30">
+            <div class="text-kcisGoldLight text-base">ACT</div>
+            <div class="text-[11px] font-normal text-slate-200" data-i18n="cert_official2">官方授權考場</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1C. Textbooks, Daily Schedule & Simple School Rules (Interactive Tabs) -->
+    <div id="textbooks-rules" class="bg-white rounded-3xl shadow-sm border border-slate-200 p-6 mb-10">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 pb-4 mb-6">
+        <div>
+          <h3 class="text-lg sm:text-xl font-extrabold text-kcisNavy flex items-center gap-2">
+            <i class="fa-solid fa-book-open text-kcisCrimson"></i>
+            <span data-i18n="trs_title">上課教材、上課制度與簡單校規</span>
+          </h3>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1" data-i18n="trs_sub">家長最關心的日常教學教材、作息制度與校園規範一目了然</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button data-trs="textbooks" class="trs-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-kcisCrimson text-white transition" data-i18n="tab_textbooks">上課教材 Textbooks</button>
+          <button data-trs="schedule" class="trs-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-kcisBg text-slate-700 hover:bg-slate-200 transition" data-i18n="tab_schedule">上課制度 Schedule</button>
+          <button data-trs="rules" class="trs-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-kcisBg text-slate-700 hover:bg-slate-200 transition" data-i18n="tab_rules">簡單校規 School Rules</button>
+        </div>
+      </div>
+      <div id="trsContent">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+
+    <!-- 1D. College Counseling & Admissions Results -->
+    <div id="college-counseling" class="bg-white rounded-3xl shadow-sm border border-slate-200 p-6">
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-kcisCrimson" data-i18n="cc_kicker">College Counseling</span>
+          <h3 class="text-lg sm:text-xl font-extrabold text-kcisNavy" data-i18n="cc_title">國內外升學輔導專區與亮眼榜單</h3>
+        </div>
+        <div class="inline-flex rounded-xl bg-kcisBg p-1 text-xs font-bold border border-slate-200">
+          <button id="ccTabIntl" class="cc-tab px-4 py-2 rounded-lg bg-kcisCrimson text-white transition" data-i18n="cc_btn_intl">海外名校 (US Top 30 / 世界百大)</button>
+          <button id="ccTabDom" class="cc-tab px-4 py-2 rounded-lg text-slate-600 hover:text-kcisNavy transition" data-i18n="cc_btn_dom">國內頂大 (台清交成政)</button>
+        </div>
+      </div>
+      <div id="ccContent">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 2: SIGNATURE PROGRAMS, DREAM-BUILDING & FOUR HOUSES
+       ===================================================================== -->
+  <section id="signature" class="py-16 lg:py-20 bg-kcisBg border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="inline-block px-3 py-1 rounded-full bg-kcisGoldSoft text-kcisNavy border border-kcisGold/40 text-xs font-extrabold tracking-wider uppercase mb-3" data-i18n="sec2_badge">Brand Differentiation</span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-kcisNavy" data-i18n="sec2_title">康橋特色課程、築夢活動與四大家族</h2>
+        <div class="gold-accent-bar"></div>
+        <p class="text-slate-600 mt-4 text-sm sm:text-base" data-i18n="sec2_desc">透過山野與海洋的菁英探索、多元才藝與四大家族文化，培養帶得走的品格與團隊領導力。</p>
+      </div>
+
+      <!-- 2A. Dream-Building Expeditions (築夢康橋) -->
+      <h3 class="text-lg font-extrabold text-kcisNavy mb-4 flex items-center gap-2">
+        <i class="fa-solid fa-mountain text-kcisCrimson"></i>
+        <span data-i18n="dream_title">菁英探索活動（築夢康橋）</span>
+      </h3>
+      <div id="dreamCardsGrid" class="grid md:grid-cols-3 gap-6 mb-12">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- 2B. Signature Curriculum Matrix -->
+      <h3 class="text-lg font-extrabold text-kcisNavy mb-4 flex items-center gap-2">
+        <i class="fa-solid fa-shapes text-kcisGold"></i>
+        <span data-i18n="matrix_title">多元特色課程矩陣</span>
+      </h3>
+      <div id="signatureMatrixGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-12">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- 2C. Four Houses System (四大家族制度) -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-kcisGold" data-i18n="house_kicker">House System</span>
+            <h3 class="text-xl font-extrabold text-kcisNavy" data-i18n="house_title">四大家族制度與年度積分</h3>
+          </div>
+          <span class="text-xs font-semibold text-kcisNavy bg-kcisGoldSoft border border-kcisGold/30 px-3 py-1.5 rounded-full" data-i18n="house_sub">跨年級混齡凝聚力 · 體育、藝術與品格競賽</span>
+        </div>
+        <div id="housesGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 3: MOUNTAIN CAMPUS MAP, BOARDING LIFE, BUS & LUNCH
+       ===================================================================== -->
+  <section id="campus-life" class="py-16 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <span class="inline-block px-3 py-1 rounded-full bg-kcisNavy/10 text-kcisNavy text-xs font-extrabold tracking-wider uppercase mb-3" data-i18n="sec3_badge">Mountain Campus & Care</span>
+      <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-kcisNavy" data-i18n="sec3_title">山林校園地圖與住宿型生活專區</h2>
+      <div class="gold-accent-bar"></div>
+      <p class="text-slate-600 mt-4 text-sm sm:text-base" data-i18n="sec3_desc">座落新店華城海拔 500 公尺山林，結合 1.8 公頃田園教學、全天候安心住宿照護、雙北綿密交通車與營養團膳。</p>
+    </div>
+
+    <!-- 3A. Interactive SVG Campus Map -->
+    <div id="campus-map-section" class="bg-white rounded-3xl shadow-sm border border-slate-200 overflow-hidden mb-10">
+      <div class="bg-kcisNavy text-white px-6 py-4 flex flex-wrap items-center justify-between gap-2 border-b-2 border-kcisGold">
+        <h3 class="font-bold text-base sm:text-lg flex items-center gap-2">
+          <i class="fa-solid fa-map-location-dot text-kcisGoldLight"></i>
+          <span data-i18n="map_title">秀岡校區互動式校園地圖（點擊地標檢視設施）</span>
+        </h3>
+        <span class="text-xs bg-kcisCrimson px-3 py-1 rounded-full font-bold" data-i18n="map_hint">支援 360° 環景導覽預覽</span>
+      </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MAIN STICKY NAVIGATION HEADER
+       ===================================================================== -->
+  <header id="top" class="sticky top-0 z-40 glass-panel border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20 gap-4">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-3 shrink-0 group">
+          <div class="w-10 h-10 lg:w-11 lg:h-11 rounded-xl bg-gradient-to-br from-kcisNavy to-kcisGreen flex items-center justify-center text-kcisGold shadow-md group-hover:scale-105 transition">
+            <i class="fa-solid fa-graduation-cap text-xl"></i>
+          </div>
+          <div class="leading-tight">
+            <div class="font-extrabold text-kcisNavy text-base lg:text-lg tracking-tight" data-i18n="brand_title">康橋國際學校 秀岡校區</div>
+            <div class="text-[11px] font-semibold text-kcisGreen tracking-wider uppercase" data-i18n="brand_sub">KCIS Xiugang Campus · G7–G12</div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden xl:flex items-center gap-1 text-sm font-semibold text-slate-700">
+          <a href="#academics" class="px-3 py-2 rounded-lg hover:bg-kcisNavy/5 hover:text-kcisNavy transition" data-i18n="nav_academics">雙軌學制與課程</a>
+          <a href="#signature" class="px-3 py-2 rounded-lg hover:bg-kcisNavy/5 hover:text-kcisNavy transition" data-i18n="nav_signature">築夢與特色</a>
+          <a href="#campus-life" class="px-3 py-2 rounded-lg hover:bg-kcisNavy/5 hover:text-kcisNavy transition" data-i18n="nav_campus">校園地圖與住宿</a>
+          <a href="#admissions" class="px-3 py-2 rounded-lg hover:bg-kcisNavy/5 hover:text-kcisNavy transition" data-i18n="nav_admissions">招生與報名</a>
+          <a href="#portal" class="px-3 py-2 rounded-lg hover:bg-kcisNavy/5 hover:text-kcisNavy transition flex items-center gap-1.5 text-kcisGreen">
+            <i class="fa-solid fa-grid-2"></i>
+            <span data-i18n="nav_portal">校內單一入口</span>
+          </a>
+        </nav>
+
+        <!-- Header Search + CTA + Mobile Menu -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button id="openSearchModalBtn" class="flex items-center gap-2 px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200/80 text-slate-600 text-xs sm:text-sm font-medium transition border border-slate-200">
+            <i class="fa-solid fa-magnifying-glass text-kcisNavy"></i>
+            <span class="hidden sm:inline" data-i18n="nav_search_btn">家長快速搜尋...</span>
+            <kbd class="hidden md:inline-block px-1.5 py-0.5 text-[10px] font-bold bg-white rounded border border-slate-300 text-slate-500">⌘K</kbd>
+          </button>
+          <a href="#booking-form" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-kcisNavy hover:bg-kcisNavyLight text-white text-xs sm:text-sm font-bold shadow-sm transition">
+            <i class="fa-regular fa-calendar-check text-kcisGold"></i>
+            <span data-i18n="nav_book">預約說明會</span>
+          </a>
+          <button id="mobileMenuBtn" class="xl:hidden p-2.5 rounded-xl bg-slate-100 text-kcisNavy hover:bg-slate-200 transition" aria-label="Menu">
+            <i class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden xl:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-1 shadow-lg">
+      <a href="#academics" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100" data-i18n="nav_academics">雙軌學制與課程</a>
+      <a href="#signature" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100" data-i18n="nav_signature">築夢與特色</a>
+      <a href="#campus-life" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100" data-i18n="nav_campus">校園地圖與住宿</a>
+      <a href="#admissions" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-100" data-i18n="nav_admissions">招生與報名</a>
+      <a href="#portal" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-kcisGreen hover:bg-kcisGreen/10" data-i18n="nav_portal">校內單一入口 (Portal)</a>
+      <a href="#booking-form" class="mobile-nav-link block mt-2 text-center px-4 py-2.5 rounded-xl bg-kcisNavy text-white font-bold" data-i18n="nav_book">預約入學說明會</a>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       HERO SECTION & GLOBAL PARENT SEARCH
+       ===================================================================== -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-kcisNavy via-[#0F2F56] to-kcisGreen text-white">
+    <!-- Decorative Geometric Background -->
+    <div class="absolute inset-0 opacity-10 pointer-events-none">
+      <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="gridPattern" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="white" stroke-width="0.8" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#gridPattern)" />
+      </svg>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <!-- Hero Left Copy -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-kcisGoldLight text-xs font-bold tracking-wide">
+            <i class="fa-solid fa-mountain-sun"></i>
+            <span data-i18n="hero_badge">新店華城山林住宿型校區 · 招收七至十二年級 (G7–G12)</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight">
+            <span data-i18n="hero_h1_line1">康橋國際學校 秀岡校區</span>
+            <span class="block text-kcisGoldLight text-xl sm:text-2xl lg:text-3xl font-bold mt-2" data-i18n="hero_h1_line2">Kang Chiao International School — Xiugang Campus</span>
+          </h1>
+
+          <p class="text-slate-200 text-base sm:text-lg max-w-2xl leading-relaxed" data-i18n="hero_tagline">
+            培育具國際競爭力的社會菁英，許孩子一個美麗的未來 — Kang Chiao Brings Me the World.
+          </p>
+
+          <!-- Prominent Global Parent Search Bar -->
+          <div class="relative max-w-2xl">
+            <div class="flex items-center bg-white rounded-2xl p-1.5 shadow-2xl border-2 border-kcisGold/40 focus-within:border-kcisGold transition">
+              <div class="pl-3.5 pr-2 text-kcisNavy">
+                <i class="fa-solid fa-magnifying-glass text-lg"></i>
+              </div>
+              <input
+                id="heroSearchInput"
+                type="text"
+                autocomplete="off"
+                class="w-full py-2.5 px-2 text-slate-800 placeholder-slate-400 text-sm sm:text-base focus:outline-none bg-transparent"
+                placeholder="家長搜尋：輸入 IB、AP、宿舍、交通車、獎學金、校規、教材、合歡山、ManageBac..."
+              />
+              <button id="heroSearchClear" class="hidden px-2 text-slate-400 hover:text-slate-600">
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </div>
+            <!-- Instant Search Dropdown Results -->
+            <div id="heroSearchResults" class="hidden absolute left-0 right-0 top-full mt-2 bg-white text-slate-800 rounded-2xl shadow-2xl border border-slate-200 max-h-80 overflow-y-auto z-30 divide-y divide-slate-100"></div>
+            <!-- Quick Tag Chips -->
+            <div class="flex flex-wrap items-center gap-1.5 mt-2.5 text-xs text-slate-300">
+              <span data-i18n="search_hot">熱門搜尋：</span>
+              <button class="quick-search-chip px-2.5 py-0.5 rounded-full bg-white/10 hover:bg-kcisGold hover:text-kcisNavy transition" data-query="IB">IB / AP</button>
+              <button class="quick-search-chip px-2.5 py-0.5 rounded-full bg-white/10 hover:bg-kcisGold hover:text-kcisNavy transition" data-query="宿舍" data-i18n="chip_dorm">宿舍生活</button>
+              <button class="quick-search-chip px-2.5 py-0.5 rounded-full bg-white/10 hover:bg-kcisGold hover:text-kcisNavy transition" data-query="交通車" data-i18n="chip_bus">交通車</button>
+              <button class="quick-search-chip px-2.5 py-0.5 rounded-full bg-white/10 hover:bg-kcisGold hover:text-kcisNavy transition" data-query="教材" data-i18n="chip_textbook">上課教材</button>
+              <button class="quick-search-chip px-2.5 py-0.5 rounded-full bg-white/10 hover:bg-kcisGold hover:text-kcisNavy transition" data-query="校規" data-i18n="chip_rules">簡單校規</button>
+              <button class="quick-search-chip px-2.5 py-0.5 rounded-full bg-white/10 hover:bg-kcisGold hover:text-kcisNavy transition" data-query="獎學金" data-i18n="chip_scholar">獎學金</button>
+            </div>
+          </div>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#booking-form" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-kcisGold hover:bg-kcisGoldLight text-kcisNavy font-extrabold text-sm shadow-lg transition">
+              <i class="fa-regular fa-calendar-check"></i>
+              <span data-i18n="cta_book">預約入學說明會</span>
+            </a>
+            <a href="#portal" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white/15 hover:bg-white/25 text-white font-bold text-sm border border-white/25 backdrop-blur transition">
+              <i class="fa-solid fa-table-cells"></i>
+              <span data-i18n="cta_portal">校內單一入口 Portal</span>
+            </a>
+            <a href="#campus-map-section" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-kcisGreen hover:bg-kcisGreenLight text-white font-bold text-sm border border-white/20 transition">
+              <i class="fa-solid fa-map-location-dot"></i>
+              <span data-i18n="cta_map">互動校園地圖</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right Key Stats Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 sm:p-7 shadow-2xl space-y-5">
+            <div class="flex items-center justify-between border-b border-white/15 pb-4">
+              <div>
+                <div class="text-xs uppercase tracking-widest text-kcisGoldLight font-bold" data-i18n="stats_kicker">Xiugang Highlights</div>
+                <div class="text-lg font-extrabold text-white" data-i18n="stats_title">秀岡校區核心優勢</div>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-kcisGold/20 text-kcisGoldLight text-xs font-bold">WASC Certified</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+                <div class="text-2xl sm:text-3xl font-black text-kcisGoldLight">G7–G12</div>
+                <div class="text-xs text-slate-200 mt-1 font-medium" data-i18n="stat_grades">國高中六年一貫雙軌學制</div>
+              </div>
+              <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+                <div class="text-2xl sm:text-3xl font-black text-kcisGoldLight">WASC</div>
+                <div class="text-xs text-slate-200 mt-1 font-medium" data-i18n="stat_wasc">美國西部學校協會認證</div>
+              </div>
+              <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+                <div class="text-xl sm:text-2xl font-black text-kcisGoldLight">AP·SAT·ACT</div>
+                <div class="text-xs text-slate-200 mt-1 font-medium" data-i18n="stat_test">官方授權考場與 IB 認證</div>
+              </div>
+              <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+                <div class="text-2xl sm:text-3xl font-black text-kcisGoldLight">1.8 ha</div>
+                <div class="text-xs text-slate-200 mt-1 font-medium" data-i18n="stat_farm">山林田園教學與住宿校園</div>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between text-xs text-slate-300 pt-1">
+              <span><i class="fa-solid fa-location-dot text-kcisGold mr-1"></i><span data-i18n="stat_loc">新北市新店區華城路800號 (海拔500m)</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 1: DUAL-TRACK ACADEMICS, CURRICULUM, TEXTBOOKS, RULES & COLLEGE
+       ===================================================================== -->
+  <section id="academics" class="py-16 lg:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <span class="inline-block px-3 py-1 rounded-full bg-kcisNavy/10 text-kcisNavy text-xs font-extrabold tracking-wider uppercase mb-3" data-i18n="sec1_badge">Academic Excellence</span>
+      <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-kcisNavy" data-i18n="sec1_title">雙軌學制與國際課程導覽</h2>
+      <p class="text-slate-600 mt-3 text-sm sm:text-base" data-i18n="sec1_desc">清晰對照中學部（雙語班）與國際部（留學班），完整透明呈現課程比例、上課教材、上課制度、簡單校規與海內外頂尖升學榜單。</p>
+    </div>
+
+    <!-- 1A. Dual-Track Comparison Matrix -->
+    <div class="bg-white rounded-3xl shadow-sm border border-slate-200 overflow-hidden mb-10">
+      <div class="bg-kcisNavy text-white px-6 py-4 flex flex-wrap items-center justify-between gap-2">
+        <h3 class="font-bold text-base sm:text-lg flex items-center gap-2">
+          <i class="fa-solid fa-code-branch text-kcisGold"></i>
+          <span data-i18n="track_matrix_title">學部明確分流對照表（中學部 vs. 國際部）</span>
+        </h3>
+        <span class="text-xs text-kcisGoldLight font-semibold" data-i18n="track_matrix_sub">G7–G12 適性分流 · 完整直升機制</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="bg-slate-50 border-b border-slate-200 text-kcisNavy">
+              <th class="p-4 font-extrabold w-1/5" data-i18n="th_item">比較項目</th>
+              <th class="p-4 font-extrabold w-2/5 bg-kcisGreen/5 text-kcisGreen">
+                <i class="fa-solid fa-book-open mr-1.5"></i><span data-i18n="th_bilingual">中學部（雙語班 Bilingual Division）</span>
+              </th>
+              <th class="p-4 font-extrabold w-2/5 bg-kcisGold/10 text-kcisNavy">
+                <i class="fa-solid fa-earth-americas mr-1.5 text-kcisGold"></i><span data-i18n="th_intl">國際部（留學班 International Division）</span>
+              </th>
+            </tr>
+          </thead>
+          <tbody id="dualTrackTableBody" class="divide-y divide-slate-200">
+            <!-- Dynamically populated by JS for full bilingual support -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- 1B. International Curriculum & Accreditation Map (IB vs AP) -->
+    <div class="grid lg:grid-cols-12 gap-6 mb-10">
+      <div class="lg:col-span-8 bg-white rounded-3xl shadow-sm border border-slate-200 p-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <h3 class="text-lg font-extrabold text-kcisNavy flex items-center gap-2">
+            <i class="fa-solid fa-compass text-kcisGold"></i>
+            <span data-i18n="intl_curr_title">國際課程地圖（IB 與 美高 AP）</span>
+          </h3>
+          <div class="inline-flex rounded-xl bg-slate-100 p-1 text-xs font-bold">
+            <button id="currTabIB" class="curr-tab px-4 py-1.5 rounded-lg bg-kcisNavy text-white transition">IB (MYP / DP)</button>
+            <button id="currTabAP" class="curr-tab px-4 py-1.5 rounded-lg text-slate-600 hover:text-kcisNavy transition">AP / AP Capstone</button>
+          </div>
+        </div>
+        <div id="currContentBox" class="space-y-4">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- Accreditation & Official Test Center Card -->
+      <div class="lg:col-span-4 bg-gradient-to-br from-kcisNavy to-kcisGreen text-white rounded-3xl p-6 shadow-md flex flex-col justify-between">
+        <div>
+          <span class="inline-block px-2.5 py-1 rounded-lg bg-kcisGold/20 text-kcisGoldLight text-xs font-bold mb-3" data-i18n="accred_badge">國際權威認證</span>
+          <h3 class="text-xl font-extrabold mb-3" data-i18n="accred_title">WASC 認證與官方考場</h3>
+          <p class="text-xs sm:text-sm text-slate-200 leading-relaxed mb-5" data-i18n="accred_desc">
+            秀岡校區通過美國西部學校協會（WASC）認證，同時為台灣少數具備多項國際標準化測驗的校內官方考場，學生免奔波即可在熟悉環境應試。
+          </p>
+        </div>
+        <div class="grid grid-cols-2 gap-2.5 text-center text-xs font-extrabold">
+          <div class="bg-white/10 rounded-xl p-3 border border-white/15">
+            <div class="text-kcisGoldLight text-base">WASC</div>
+            <div class="text-[11px] font-normal text-slate-200" data-i18n="cert_wasc">國際學校認證</div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-3 border border-white/15">
+            <div class="text-kcisGoldLight text-base">IB World</div>
+            <div class="text-[11px] font-normal text-slate-200">MYP & DP</div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-3 border border-white/15">
+            <div class="text-kcisGoldLight text-base">AP / SAT</div>
+            <div class="text-[11px] font-normal text-slate-200" data-i18n="cert_official">官方授權考場</div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-3 border border-white/15">
+            <div class="text-kcisGoldLight text-base">ACT</div>
+            <div class="text-[11px] font-normal text-slate-200" data-i18n="cert_official2">官方授權考場</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1C. Textbooks, Daily Schedule & Simple School Rules (Interactive Tabs) -->
+    <div id="textbooks-rules" class="bg-white rounded-3xl shadow-sm border border-slate-200 p-6 mb-10">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 pb-4 mb-6">
+        <div>
+          <h3 class="text-lg sm:text-xl font-extrabold text-kcisNavy flex items-center gap-2">
+            <i class="fa-solid fa-books text-kcisGold"></i>
+            <span data-i18n="trs_title">上課教材、上課制度與簡單校規</span>
+          </h3>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1" data-i18n="trs_sub">家長最關心的日常教學教材、作息制度與校園規範一目了然</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button data-trs="textbooks" class="trs-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-kcisNavy text-white transition" data-i18n="tab_textbooks">上課教材 Textbooks</button>
+          <button data-trs="schedule" class="trs-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="tab_schedule">上課制度 Schedule</button>
+          <button data-trs="rules" class="trs-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="tab_rules">簡單校規 School Rules</button>
+        </div>
+      </div>
+      <div id="trsContent">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+
+    <!-- 1D. College Counseling & Admissions Results -->
+    <div id="college-counseling" class="bg-white rounded-3xl shadow-sm border border-slate-200 p-6">
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-kcisGreen" data-i18n="cc_kicker">College Counseling</span>
+          <h3 class="text-lg sm:text-xl font-extrabold text-kcisNavy" data-i18n="cc_title">國內外升學輔導專區與亮眼榜單</h3>
+        </div>
+        <div class="inline-flex rounded-xl bg-slate-100 p-1 text-xs font-bold">
+          <button id="ccTabIntl" class="cc-tab px-4 py-2 rounded-lg bg-kcisNavy text-white transition" data-i18n="cc_btn_intl">海外名校 (US Top 30 / 世界百大)</button>
+          <button id="ccTabDom" class="cc-tab px-4 py-2 rounded-lg text-slate-600 hover:text-kcisNavy transition" data-i18n="cc_btn_dom">國內頂大 (台清交成政)</button>
+        </div>
+      </div>
+      <div id="ccContent">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 2: SIGNATURE PROGRAMS, DREAM-BUILDING & FOUR HOUSES
+       ===================================================================== -->
+  <section id="signature" class="py-16 lg:py-20 bg-slate-100/80 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="inline-block px-3 py-1 rounded-full bg-kcisGreen/10 text-kcisGreen text-xs font-extrabold tracking-wider uppercase mb-3" data-i18n="sec2_badge">Brand Differentiation</span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-kcisNavy" data-i18n="sec2_title">康橋特色課程、築夢活動與四大家族</h2>
+        <p class="text-slate-600 mt-3 text-sm sm:text-base" data-i18n="sec2_desc">透過山野與海洋的菁英探索、多元才藝與四大家族文化，培養帶得走的品格與團隊領導力。</p>
+      </div>
+
+      <!-- 2A. Dream-Building Expeditions (築夢康橋) -->
+      <h3 class="text-lg font-extrabold text-kcisNavy mb-4 flex items-center gap-2">
+        <i class="fa-solid fa-mountain text-kcisGold"></i>
+        <span data-i18n="dream_title">菁英探索活動（築夢康橋）</span>
+      </h3>
+      <div id="dreamCardsGrid" class="grid md:grid-cols-3 gap-6 mb-12">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- 2B. Signature Curriculum Matrix -->
+      <h3 class="text-lg font-extrabold text-kcisNavy mb-4 flex items-center gap-2">
+        <i class="fa-solid fa-shapes text-kcisGreen"></i>
+        <span data-i18n="matrix_title">多元特色課程矩陣</span>
+      </h3>
+      <div id="signatureMatrixGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-12">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- 2C. Four Houses System (四大家族制度) -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-kcisGold" data-i18n="house_kicker">House System</span>
+            <h3 class="text-xl font-extrabold text-kcisNavy" data-i18n="house_title">四大家族制度與年度積分</h3>
+          </div>
+          <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-3 py-1.5 rounded-full" data-i18n="house_sub">跨年級混齡凝聚力 · 體育、藝術與品格競賽</span>
+        </div>
+        <div id="housesGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 3: MOUNTAIN CAMPUS MAP, BOARDING LIFE, BUS & LUNCH
+       ===================================================================== -->
+  <section id="campus-life" class="py-16 lg:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <span class="inline-block px-3 py-1 rounded-full bg-kcisNavy/10 text-kcisNavy text-xs font-extrabold tracking-wider uppercase mb-3" data-i18n="sec3_badge">Mountain Campus & Care</span>
+      <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-kcisNavy" data-i18n="sec3_title">山林校園地圖與住宿型生活專區</h2>
+      <p class="text-slate-600 mt-3 text-sm sm:text-base" data-i18n="sec3_desc">座落新店華城海拔 500 公尺山林，結合 1.8 公頃田園教學、全天候安心住宿照護、雙北綿密交通車與營養團膳。</p>
+    </div>
+
+    <!-- 3A. Interactive SVG Campus Map -->
+    <div id="campus-map-section" class="bg-white rounded-3xl shadow-sm border border-slate-200 overflow-hidden mb-10">
+      <div class="bg-kcisGreen text-white px-6 py-4 flex flex-wrap items-center justify-between gap-2">
+        <h3 class="font-bold text-base sm:text-lg flex items-center gap-2">
+          <i class="fa-solid fa-map-location-dot text-kcisGoldLight"></i>
+          <span data-i18n="map_title">秀岡校區互動式校園地圖（點擊地標檢視設施）</span>
+        </h3>
+        <span class="text-xs bg-white/15 px-3 py-1 rounded-full" data-i18n="map_hint">支援 360° 環景導覽預覽</span>
+      </div>
+      <div class="grid lg:grid-cols-12">
+        <!-- SVG Map Canvas -->
+        <div class="lg:col-span-8 p-4 sm:p-6 bg-[#EEF5F0] relative flex items-center justify-center">
+          <svg viewBox="0 0 800 460" class="w-full h-auto rounded-2xl shadow-inner bg-gradient-to-b from-[#DCECE1] to-[#C8E1D0] border border-kcisGreen/20">
+            <!-- Mountain Contour Lines -->
+            <path d="M0,120 Q200,60 420,110 T800,80 L800,0 L0,0 Z" fill="#B7D7C2" opacity="0.6" />
+            <path d="M0,380 Q260,330 520,390 T800,350 L800,460 L0,460 Z" fill="#A9CEB6" opacity="0.5" />
+            <!-- Campus Main Road -->
+            <path d="M40,420 C180,340 280,260 440,250 C600,240 680,170 760,120" fill="none" stroke="#F8FAFC" stroke-width="14" stroke-linecap="round" />
+            <path d="M40,420 C180,340 280,260 440,250 C600,240 680,170 760,120" fill="none" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="6,6" />
+            <!-- Eco Pond -->
+            <ellipse cx="620" cy="340" rx="75" ry="40" fill="#60A5FA" opacity="0.55" stroke="#2563EB" stroke-width="2" />
+            <!-- Pastoral Farm Zone -->
+            <rect x="520" y="280" width="210" height="125" rx="20" fill="#4ADE80" opacity="0.22" stroke="#16A34A" stroke-width="2" stroke-dasharray="5,5" />
+            <!-- European Academic Building Block -->
+            <rect x="170" y="135" width="160" height="80" rx="12" fill="#0B2545" opacity="0.18" stroke="#0B2545" stroke-width="2" />
+            <!-- Dormitory Block -->
+            <rect x="470" y="85" width="130" height="65" rx="12" fill="#C59B27" opacity="0.2" stroke="#C59B27" stroke-width="2" />
+
+            <!-- Clickable Landmark Pins (Rendered/Wired via JS) -->
+            <g id="mapPinsGroup"></g>
+          </svg>
+        </div>
+
+        <!-- Selected Landmark Info Panel -->
+        <div class="lg:col-span-4 p-6 flex flex-col justify-between bg-white border-t lg:border-t-0 lg:border-l border-slate-200">
+          <div id="mapDetailPanel" class="space-y-4">
+            <!-- Populated by JS -->
+          </div>
+          <div class="pt-5 mt-5 border-t border-slate-100">
+            <div class="text-xs font-bold text-slate-400 uppercase mb-2" data-i18n="map_quick_select">快速切換地標</div>
+            <div id="mapQuickButtons" class="flex flex-wrap gap-1.5"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3A-2. Real Campus Photo & Video Gallery (秀岡校園實景寫真) -->
+    <div id="campus-gallery" class="bg-white rounded-3xl shadow-sm border border-slate-200 p-6 mb-10">
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-5">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-kcisCrimson" data-i18n="gallery_kicker">Real Campus Gallery</span>
+          <h3 class="text-xl font-extrabold text-kcisNavy" data-i18n="gallery_title">秀岡校園實景寫真 / Xiugang Real-Scene Gallery</h3>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <label for="localPhotoUpload" class="cursor-pointer inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-kcisGoldSoft hover:bg-kcisGold/25 text-kcisNavy border border-kcisGold/50 text-xs font-extrabold transition">
+            <i class="fa-solid fa-cloud-arrow-up text-kcisCrimson"></i>
+            <span data-i18n="gallery_upload_btn">替換/上傳自備照片</span>
+          </label>
+          <input id="localPhotoUpload" type="file" accept="image/*" multiple class="hidden" />
+        </div>
+      </div>
+
+      <!-- Gallery Filter Buttons -->
+      <div class="flex flex-wrap gap-2 mb-5">
+        <button data-gcat="all" class="gallery-filter px-4 py-1.5 rounded-xl text-xs font-bold bg-kcisCrimson text-white transition" data-i18n="gcat_all">全部 All</button>
+        <button data-gcat="facilities" class="gallery-filter px-4 py-1.5 rounded-xl text-xs font-bold bg-kcisBg text-slate-700 hover:bg-slate-200 transition" data-i18n="gcat_facilities">校園設施 Facilities</button>
+        <button data-gcat="boarding" class="gallery-filter px-4 py-1.5 rounded-xl text-xs font-bold bg-kcisBg text-slate-700 hover:bg-slate-200 transition" data-i18n="gcat_boarding">住宿與日常 Boarding & Life</button>
+        <button data-gcat="dream" class="gallery-filter px-4 py-1.5 rounded-xl text-xs font-bold bg-kcisBg text-slate-700 hover:bg-slate-200 transition" data-i18n="gcat_dream">築夢活動 Dream-Building</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div id="campusGalleryGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+
+    <!-- 3B. Boarding Life Guide (住宿生活全解析) -->
+    <div id="boarding-section" class="bg-white rounded-3xl shadow-sm border border-slate-200 p-6 mb-10">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-kcisGold" data-i18n="dorm_kicker">24/7 Boarding Care</span>
+          <h3 class="text-xl font-extrabold text-kcisNavy" data-i18n="dorm_title">住宿生活全解析（讓家長完全安心）</h3>
+        </div>
+        <span class="px-3 py-1 rounded-full bg-kcisCrimsonSoft text-kcisCrimson text-xs font-bold" data-i18n="dorm_badge">舍監 24 小時照護 · 護理師駐校</span>
+      </div>
+
+      <!-- Real Boarding & IBDP Daily Life Photos -->
+      <div class="grid md:grid-cols-2 gap-5 mb-6">
+        <button
+          type="button"
+          onclick="openMediaModal({ type: 'video', videoId: 'Lowb3zWPAOY', img: 'https://i.ytimg.com/vi/Lowb3zWPAOY/hqdefault.jpg', title: currentLang === 'zh' ? '秀岡校區學生宿舍與住宿生活實景' : 'Xiugang Campus Dormitory & Boarding Student Life' })"
+          class="group relative rounded-2xl overflow-hidden border border-slate-200 shadow-sm text-left block"
+        >
+          <img src="https://i.ytimg.com/vi/Lowb3zWPAOY/hqdefault.jpg" alt="秀岡校區宿舍實景" class="w-full h-52 object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null;this.src='https://placehold.co/640x360/183868/D4A024?text=Boarding+Life';" />
+          <div class="absolute inset-0 bg-gradient-to-t from-kcisNavyDeep/85 via-transparent to-transparent"></div>
+          <div class="absolute top-3 right-3 w-10 h-10 rounded-full bg-kcisCrimson text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition">
+            <i class="fa-solid fa-play text-xs ml-0.5"></i>
+          </div>
+          <div class="absolute bottom-3 left-4 right-4 text-white">
+            <div class="text-[11px] font-bold text-kcisGoldLight uppercase" data-i18n="dorm_photo1_kicker">Boarding Video · 住宿實景</div>
+            <div class="font-extrabold text-sm" data-i18n="dorm_photo1_title">秀岡學生宿舍與溫馨晚自習日常</div>
+          </div>
+        </button>
+
+        <button
+          type="button"
+          onclick="openMediaModal({ type: 'video', videoId: 'hrSKtCuGang', img: 'https://i.ytimg.com/vi/hrSKtCuGang/hqdefault.jpg', title: currentLang === 'zh' ? '秀岡校區 IBDP 學生校園日常' : 'Xiugang Campus IBDP Student Daily Campus Life' })"
+          class="group relative rounded-2xl overflow-hidden border border-slate-200 shadow-sm text-left block"
+        >
+          <img src="https://i.ytimg.com/vi/hrSKtCuGang/hqdefault.jpg" alt="秀岡校區IBDP學生日常" class="w-full h-52 object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null;this.src='https://placehold.co/640x360/183868/D4A024?text=IBDP+Campus+Life';" />
+          <div class="absolute inset-0 bg-gradient-to-t from-kcisNavyDeep/85 via-transparent to-transparent"></div>
+          <div class="absolute top-3 right-3 w-10 h-10 rounded-full bg-kcisCrimson text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition">
+            <i class="fa-solid fa-play text-xs ml-0.5"></i>
+          </div>
+          <div class="absolute bottom-3 left-4 right-4 text-white">
+            <div class="text-[11px] font-bold text-kcisGoldLight uppercase" data-i18n="dorm_photo2_kicker">Campus Life · 學習日常</div>
+            <div class="font-extrabold text-sm" data-i18n="dorm_photo2_title">IBDP 學生山林校園學習與生活紀實</div>
+          </div>
+        </button>
+      </div>
+
+      <div id="boardingCardsGrid" class="grid md:grid-cols-3 gap-5">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+
+    <!-- 3C. Interactive School Bus Route & Weekly Lunch Menu Finder -->
+    <div id="bus-lunch-section" class="grid lg:grid-cols-12 gap-6">
+      <!-- School Bus Route Finder -->
+      <div class="lg:col-span-7 bg-white rounded-3xl shadow-sm border border-slate-200 p-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <h3 class="text-lg font-extrabold text-kcisNavy flex items-center gap-2">
+            <i class="fa-solid fa-bus text-kcisCrimson"></i>
+            <span data-i18n="bus_title">雙北交通車路線與發車查詢</span>
+          </h3>
+          <a href="https://volunteer.kcis.ntpc.edu.tw/KCTLS_STD/SD06.aspx?ASParam=" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-kcisCrimson hover:underline">
+            <span data-i18n="bus_official">交通車系統</span> <i class="fa-solid fa-arrow-up-right-from-square ml-0.5"></i>
+          </a>
+        </div>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <input id="busSearchInput" type="text" class="flex-1 min-w-[180px] px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-kcisNavy" placeholder="搜尋站名或區域（如：信義、板橋、捷運）..." />
+          <select id="busAreaFilter" class="px-3 py-2 rounded-xl border border-slate-200 text-sm bg-slate-50 font-semibold text-slate-700 focus:outline-none">
+            <option value="all" data-i18n="bus_all">全部路線 All Routes</option>
+            <option value="xindian">新店 / 景美</option>
+            <option value="taipei">台北市區 (信義/大安/內湖)</option>
+            <option value="newtaipei">新北市區 (板橋/中永和/淡水)</option>
+          </select>
+        </div>
+        <div id="busRoutesList" class="space-y-2.5 max-h-72 overflow-y-auto pr-1">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Weekly Lunch Menu & POS -->
+      <div class="lg:col-span-5 bg-white rounded-3xl shadow-sm border border-slate-200 p-6 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <h3 class="text-lg font-extrabold text-kcisNavy flex items-center gap-2">
+              <i class="fa-solid fa-utensils text-kcisGold"></i>
+              <span data-i18n="lunch_title">每週營養午餐菜單</span>
+            </h3>
+            <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-kcisGoldSoft text-kcisNavy border border-kcisGold/30" data-i18n="lunch_dietitian">營養師把關</span>
+          </div>
+          <!-- Day Tabs -->
+          <div id="lunchDayTabs" class="grid grid-cols-5 gap-1.5 mb-4">
+            <!-- Populated by JS -->
+          </div>
+          <!-- Menu Details -->
+          <div id="lunchMenuCard" class="bg-kcisBg rounded-2xl p-4 border border-slate-200/80 space-y-2.5">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+        <a href="https://www.kcis.ntpc.edu.tw/_XiugangCampus/zh/XGlinks.html" target="_blank" class="mt-4 w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-kcisCrimson hover:bg-kcisCrimsonDeep text-white text-sm font-bold transition">
+          <i class="fa-solid fa-bowl-food text-kcisGoldLight"></i>
+          <span data-i18n="lunch_pos_btn">前往午餐預選系統 (POS)</span>
+          <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+        </a>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 4: ROLLING ADMISSIONS & ONLINE INFO SESSION BOOKING
+       ===================================================================== -->
+  <section id="admissions" class="py-16 lg:py-20 bg-kcisBg border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="inline-block px-3 py-1 rounded-full bg-kcisCrimsonSoft text-kcisCrimson text-xs font-extrabold tracking-wider uppercase mb-3" data-i18n="sec4_badge">Rolling Admissions</span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-kcisNavy" data-i18n="sec4_title">滾動式招生簡章與線上說明會預約</h2>
+        <div class="gold-accent-bar"></div>
+        <p class="text-slate-600 mt-4 text-sm sm:text-base" data-i18n="sec4_desc">秀岡校區採直升為主、餘額對外招生的滾動式申請制。歡迎先預約入學說明會，深入了解課程與夢想支持獎學金。</p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- 4A. Admissions Guide by Applicant Type -->
+        <div class="lg:col-span-7 bg-white rounded-3xl shadow-sm border border-slate-200 p-6">
+          <h3 class="text-lg font-extrabold text-kcisNavy mb-4 flex items-center gap-2">
+            <i class="fa-solid fa-file-signature text-kcisGold"></i>
+            <span data-i18n="adm_guide_title">分眾招生簡章與資格</span>
+          </h3>
+          <div class="flex flex-wrap gap-2 mb-5">
+            <button data-adm="g7" class="adm-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-kcisCrimson text-white transition" data-i18n="adm_g7">G7 新生入學</button>
+            <button data-adm="g10" class="adm-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-kcisBg text-slate-700 hover:bg-slate-200 transition" data-i18n="adm_g10">G10 申請入學</button>
+            <button data-adm="transfer" class="adm-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-kcisBg text-slate-700 hover:bg-slate-200 transition" data-i18n="adm_transfer">各年級轉學生</button>
+            <button data-adm="intl" class="adm-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-kcisBg text-slate-700 hover:bg-slate-200 transition" data-i18n="adm_intl">非台灣籍學生</button>
+          </div>
+          <div id="admContentBox" class="space-y-4">
+            <!-- Populated by JS -->
+          </div>
+          <!-- Dream Support Scholarship Highlight -->
+          <div id="scholarship-box" class="mt-6 p-4 rounded-2xl bg-kcisGoldSoft border border-kcisGold/50 flex items-start gap-3">
+            <div class="w-10 h-10 rounded-xl bg-kcisGold text-kcisNavyDeep flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-trophy text-lg"></i>
+            </div>
+            <div>
+              <h4 class="font-extrabold text-kcisNavy text-sm" data-i18n="scholar_title">夢想支持獎學金（Dream Support Scholarship）</h4>
+              <p class="text-xs text-slate-700 mt-1 leading-relaxed" data-i18n="scholar_desc">針對學業優異、具備特殊專長（數理、語文、藝術、體育）或具領導潛力之優秀新生，最高提供學雜費全額減免與海外研習補助。</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4B. Interactive Info Session Booking Form -->
+        <div id="booking-form" class="lg:col-span-5 bg-kcisNavy text-white rounded-3xl p-6 sm:p-7 shadow-xl border-2 border-kcisGold/40">
+            <h3 class="text-xl font-extrabold mt-1" data-i18n="book_title">預約入學說明會</h3>
+            <p class="text-xs text-slate-300 mt-1" data-i18n="book_sub">線上即時完成預約，系統將立即產生專屬報到編號。</p>
+          </div>
+          <form id="infoSessionForm" class="space-y-4 text-sm">
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-semibold text-slate-200 mb-1" data-i18n="form_div">報考學部</label>
+                <select id="bookDivision" required class="w-full px-3 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white focus:outline-none focus:border-kcisGold">
+                  <option value="國中 (G7-G9)" class="text-slate-900">國中 (G7–G9)</option>
+                  <option value="高中 (G10-G12)" class="text-slate-900">高中 (G10–G12)</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-200 mb-1" data-i18n="form_track">目標班別</label>
+                <select id="bookTrack" required class="w-full px-3 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white focus:outline-none focus:border-kcisGold">
+                  <option value="中學部雙語班" class="text-slate-900">中學部（雙語班）</option>
+                  <option value="國際部留學班" class="text-slate-900">國際部（留學班）</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-200 mb-1" data-i18n="form_date">說明會場次</label>
+              <select id="bookDate" required class="w-full px-3 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white focus:outline-none focus:border-kcisGold">
+                <option value="2026/12/19 (六) 09:30 秀岡實體場" class="text-slate-900">2026/12/19 (六) 09:30 秀岡實體場</option>
+                <option value="2027/01/09 (六) 14:00 線上直播場" class="text-slate-900">2027/01/09 (六) 14:00 線上直播場</option>
+                <option value="2027/01/23 (六) 09:30 秀岡實體場" class="text-slate-900">2027/01/23 (六) 09:30 秀岡實體場</option>
+              </select>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-semibold text-slate-200 mb-1" data-i18n="form_parent">家長姓名 *</label>
+                <input id="bookParent" type="text" required class="w-full px-3 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 focus:outline-none focus:border-kcisGold" placeholder="王小明" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-200 mb-1" data-i18n="form_student">學生姓名 *</label>
+                <input id="bookStudent" type="text" required class="w-full px-3 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 focus:outline-none focus:border-kcisGold" placeholder="王小華" />
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+            <button type="submit" class="w-full py-3 rounded-xl bg-kcisCrimson hover:bg-kcisCrimsonDeep text-white font-extrabold shadow-lg transition flex items-center justify-center gap-2">
+              <i class="fa-solid fa-paper-plane text-kcisGoldLight"></i>
+              <span data-i18n="form_submit">立即送出預約</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 5: SINGLE SIGN-ON CAMPUS PORTAL (Reference: XGlinks.html)
+       ===================================================================== -->
+  <section id="portal" class="py-16 lg:py-20 bg-kcisNavyDeep text-white border-t-4 border-kcisGold">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-kcisGold/20 text-kcisGoldLight text-xs font-extrabold tracking-wider uppercase mb-2" data-i18n="sec5_badge">Single Sign-On Hub</span>
+          <h2 class="text-2xl sm:text-3xl font-black" data-i18n="sec5_title">秀岡校內單一入口（Campus Portal）</h2>
+          <p class="text-slate-300 text-sm mt-1" data-i18n="sec5_desc">整合教學學習、生活服務與校園媒體，點擊各功能方塊即可直接開啟對應系統。</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="openAddCustomLinkBtn" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-kcisGold hover:bg-kcisGoldLight text-kcisNavyDeep text-xs font-extrabold shadow-sm transition">
+            <i class="fa-solid fa-plus"></i>
+            <span data-i18n="portal_add_custom">新增自訂網站連結</span>
+          </button>
+          <a href="https://www.kcis.ntpc.edu.tw/_XiugangCampus/zh/XGlinks.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-kcisGold/40 text-xs font-bold transition">
+            <i class="fa-solid fa-up-right-from-square text-kcisGoldLight"></i>
+            <span data-i18n="portal_official_hub">開啟官方 XGlinks 總入口</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Portal Category Filter Buttons (5 Official Categories) -->
+      <div class="flex flex-wrap gap-2 mb-6">
+        <button data-pcat="all" class="portal-filter px-4 py-2 rounded-xl text-xs font-bold bg-kcisCrimson text-white transition" data-i18n="pcat_all">全部 (ALL)</button>
+        <button data-pcat="student" class="portal-filter px-4 py-2 rounded-xl text-xs font-bold bg-white/10 text-white hover:bg-white/20 transition" data-i18n="pcat_student">學生系統 (Student Systems)</button>
+        <button data-pcat="campus" class="portal-filter px-4 py-2 rounded-xl text-xs font-bold bg-white/10 text-white hover:bg-white/20 transition" data-i18n="pcat_campus">校內專區 (Campus Services)</button>
+        <button data-pcat="info" class="portal-filter px-4 py-2 rounded-xl text-xs font-bold bg-white/10 text-white hover:bg-white/20 transition" data-i18n="pcat_info">常用資訊 (Resources & Info)</button>
+        <button data-pcat="pub" class="portal-filter px-4 py-2 rounded-xl text-xs font-bold bg-white/10 text-white hover:bg-white/20 transition" data-i18n="pcat_pub">刊物與新生 (Publications & Freshman)</button>
+      </div>
+
+      <!-- Portal App Tiles Grid (18 Official Linked Apps + Custom Links) -->
+      <div id="portalGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 6: REGULATORY COMPLIANCE, SECURITY & FOOTER
+       ===================================================================== -->
+  <footer class="bg-kcisNavy text-slate-300 border-t border-kcisGold/30">
+    <!-- Statutory Public Disclosure Bar (新北市教育局法定公開專區) -->
+    <div class="bg-kcisNavyDeep/90 border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-wrap items-center justify-between gap-3 text-xs">
+        <span class="font-bold text-kcisGoldLight flex items-center gap-1.5">
+          <i class="fa-solid fa-scale-balanced"></i>
+          <span data-i18n="reg_title">新北市教育局法定公開專區：</span>
+        </span>
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="https://www.kcis.ntpc.edu.tw/" target="_blank" class="hover:text-white transition" data-i18n="reg_family">家庭教育專區</a>
+          <a href="https://www.kcis.ntpc.edu.tw/" target="_blank" class="hover:text-white transition" data-i18n="reg_gender">性別平等教育</a>
+          <button id="openBullyModalBtn" class="text-kcisGoldLight hover:text-white font-bold transition flex items-center gap-1">
+            <i class="fa-solid fa-shield-heart text-kcisCrimson"></i>
+            <span data-i18n="reg_bully">反霸凌申訴專線與管道</span>
+          </button>
+          <a href="https://www.kcis.ntpc.edu.tw/" target="_blank" class="hover:text-white transition" data-i18n="reg_eval">校務評鑑資訊</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Footer Content -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid md:grid-cols-3 gap-8 text-sm">
+      <div class="space-y-3">
+        <div class="flex items-center gap-2.5">
+          <img
+            src="Screenshot 2026-12-09 at 8.47.39 AM.jpg"
+            alt="康橋國際學校校徽 KCIS Crest"
+            class="w-9 h-9 shrink-0 object-contain rounded-full bg-white/95 p-0.5 shadow-sm"
+            onerror="this.onerror=null;this.src='https://placehold.co/72x72/183868/D4A024?text=KCIS';"
+          />
+          <div class="font-extrabold text-white text-base" data-i18n="brand_title">康橋國際學校 秀岡校區</div>
+        </div>
+        <p class="text-xs text-slate-300 leading-relaxed" data-i18n="footer_desc">
+          Kang Chiao International School — Xiugang Campus. 培育具國際競爭力的社會菁英，許孩子一個美麗的未來。
+        </p>
+        <div class="flex flex-wrap gap-2 pt-1">
+          <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-kcisNavyDeep text-kcisGoldLight border border-kcisGold/30 text-[11px] font-bold">
+            <i class="fa-solid fa-lock"></i> SSL Encrypted
+          </span>
+          <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-kcisNavyDeep text-kcisGoldLight border border-kcisGold/30 text-[11px] font-bold">
+            <i class="fa-solid fa-universal-access"></i> WCAG 2.1 AA
+          </span>
+        </div>
+      </div>
+
+      <div class="space-y-2 text-xs">
+        <div class="font-bold text-white text-sm mb-2" data-i18n="footer_contact">聯絡資訊 Contact</div>
+        <div><i class="fa-solid fa-location-dot text-kcisGold mr-2"></i><span data-i18n="footer_addr">231049 新北市新店區華城路800號</span></div>
+        <div><i class="fa-solid fa-phone text-kcisGold mr-2"></i>(02) 2216-6000</div>
+        <div><i class="fa-solid fa-envelope text-kcisGold mr-2"></i>admissions@kcis.ntpc.edu.tw</div>
+      </div>
+
+      <div class="space-y-2 text-xs">
+        <div class="font-bold text-white text-sm mb-2" data-i18n="footer_legal">資安與隱私權</div>
+        <button id="openPrivacyModalBtn" class="block text-left text-slate-300 hover:text-kcisGoldLight transition" data-i18n="footer_privacy">個資保護聲明 (Personal Data Protection)</button>
+        <a href="#portal" class="block text-slate-300 hover:text-kcisGoldLight transition" data-i18n="nav_portal">校內單一入口 (Portal)</a>
+        <div class="pt-3 text-slate-500">© 2026 Kang Chiao International School — Xiugang Campus. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       REUSABLE MODAL DIALOG (360 Tour, Booking Confirmation, Anti-Bullying, Privacy, Search)
+       ===================================================================== -->
+  <div id="globalModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm">
+    <div id="globalModalCard" class="bg-white rounded-3xl max-w-2xl w-full shadow-2xl overflow-hidden animate-fadeIn">
+      <div class="bg-kcisNavy text-white px-6 py-4 flex items-center justify-between border-b-2 border-kcisGold">
+        <h4 id="modalTitle" class="font-extrabold text-base pr-4">Modal Title</h4>
+        <button id="closeModalBtn" class="w-8 h-8 rounded-full hover:bg-white/15 flex items-center justify-center transition shrink-0" aria-label="Close">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div id="modalBody" class="p-6 text-sm text-slate-700 max-h-[80vh] overflow-y-auto"></div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       APPLICATION JAVASCRIPT: i18n, Search, Interactive Modules & State
+       ===================================================================== -->
+  <script>
+    // =========================================================================
+    // 1. STATE & BILINGUAL DICTIONARY (繁體中文 / English)
+    // =========================================================================
+    let currentLang = 'zh';
+    let currentCurrTab = 'ib';
+    let currentTrsTab = 'textbooks';
+    let currentCcTab = 'intl';
+    let currentAdmTab = 'g7';
+    let currentPortalCat = 'all';
+    let currentMapPinId = 'academic';
+    let currentLunchDay = 0;
+    let currentGalleryCat = 'all';
+
+    const i18n = {
+      zh: {
+        campus_active: '秀岡校區 Xiugang (G7–G12)',
+        campus_xg: '秀岡校區 Xiugang',
+        campus_qs: '青山校區 Qingshan (K–G6)',
+        campus_lk: '林口校區 Linkou (K–G12)',
+        campus_hc: '新竹校區 Hsinchu (K–G9)',
+        campus_kh: '康軒校區 Kang Hsuan',
+        great_short: 'Global · Responsible · Enthusiastic · Adventurous · Thoughtful',
+        a11y_font: '字體大小',
+        a11y_contrast: '高對比',
+        brand_title: '康橋國際學校 秀岡校區',
+        brand_sub: 'KCIS Xiugang Campus · G7–G12',
+        nav_academics: '雙軌學制與課程',
+        nav_signature: '築夢與特色',
+        nav_campus: '校園地圖與住宿',
+        nav_admissions: '招生與報名',
+        nav_portal: '校內單一入口',
+        nav_search_btn: '家長快速搜尋...',
+        nav_book: '預約說明會',
+        hero_badge: '新店華城山林住宿型校區 · 招收七至十二年級 (G7–G12)',
+        hero_h1_line1: '康橋國際學校 秀岡校區',
+        hero_h1_line2: 'Kang Chiao International School — Xiugang Campus',
+        hero_tagline: '培育具國際競爭力的社會菁英，許孩子一個美麗的未來 — Kang Chiao Brings Me the World.',
+        search_hot: '熱門搜尋：',
+        chip_dorm: '宿舍生活',
+        chip_bus: '交通車',
+        chip_textbook: '上課教材',
+        chip_rules: '簡單校規',
+        chip_scholar: '獎學金',
+        cta_book: '預約入學說明會',
+        cta_portal: '校內單一入口 Portal',
+        cta_map: '互動校園地圖',
+        hero_film_kicker: 'Campus Film · 實景空拍',
+        hero_film_title: '校園實景導覽 / Campus Film',
+        stats_kicker: 'Xiugang Highlights',
+        stats_title: '秀岡校區核心優勢',
+        stat_grades: '國高中六年一貫雙軌學制',
+        stat_wasc: '美國西部學校協會認證',
+        stat_test: '官方授權考場與 IB 認證',
+        stat_farm: '山林田園教學與住宿校園',
+        stat_loc: '新北市新店區華城路800號 (海拔500m)',
+        sec1_badge: 'Academic Excellence',
+        sec1_title: '雙軌學制與國際課程導覽',
+        sec1_desc: '清晰對照中學部（雙語班）與國際部（留學班），完整透明呈現課程比例、上課教材、上課制度、簡單校規與海內外頂尖升學榜單。',
+        track_matrix_title: '學部明確分流對照表（中學部 vs. 國際部）',
+        track_matrix_sub: 'G7–G12 適性分流 · 完整直升機制',
+        th_item: '比較項目',
+        th_bilingual: '中學部（雙語班 Bilingual Division）',
+        th_intl: '國際部（留學班 International Division）',
+        intl_curr_title: '國際課程地圖（IB 與 美高 AP）',
+        accred_badge: '國際權威認證',
+        accred_title: 'WASC 認證與官方考場',
+        accred_desc: '秀岡校區通過美國西部學校協會（WASC）認證，同時為台灣少數具備多項國際標準化測驗的校內官方考場，學生免奔波即可在熟悉環境應試。',
+        cert_wasc: '國際學校認證',
+        cert_official: '官方授權考場',
+        cert_official2: '官方授權考場',
+        trs_title: '上課教材、上課制度與簡單校規',
+        trs_sub: '家長最關心的日常教學教材、作息制度與校園規範一目了然',
+        tab_textbooks: '上課教材 Textbooks',
+        tab_schedule: '上課制度 Schedule',
+        tab_rules: '簡單校規 School Rules',
+        cc_kicker: 'College Counseling',
+        cc_title: '國內外升學輔導專區與亮眼榜單',
+        cc_btn_intl: '海外名校 (US Top 30 / 世界百大)',
+        cc_btn_dom: '國內頂大 (台清交成政)',
+        sec2_badge: 'Brand Differentiation',
+        sec2_title: '康橋特色課程、築夢活動與四大家族',
+        sec2_desc: '透過山野與海洋的菁英探索、多元才藝與四大家族文化，培養帶得走的品格與團隊領導力。',
+        dream_title: '菁英探索活動（築夢康橋）',
+        matrix_title: '多元特色課程矩陣',
+        house_kicker: 'House System',
+        house_title: '四大家族制度與年度積分',
+        house_sub: '跨年級混齡凝聚力 · 體育、藝術與品格競賽',
+        sec3_badge: 'Mountain Campus & Care',
+        sec3_title: '山林校園地圖與住宿型生活專區',
+        sec3_desc: '座落新店華城海拔 500 公尺山林，結合 1.8 公頃田園教學、全天候安心住宿照護、雙北綿密交通車與營養團膳。',
+        map_title: '秀岡校區互動式校園地圖（點擊地標檢視設施）',
+        map_hint: '支援 360° 環景導覽預覽',
+        map_quick_select: '快速切換地標',
+        gallery_kicker: 'Real Campus Gallery',
+        gallery_title: '秀岡校園實景寫真 / Xiugang Real-Scene Gallery',
+        gallery_upload_btn: '替換/上傳自備照片',
+        gcat_all: '全部 All',
+        gcat_facilities: '校園設施 Facilities',
+        gcat_boarding: '住宿與日常 Boarding & Life',
+        gcat_dream: '築夢活動 Dream-Building',
+        dorm_kicker: '24/7 Boarding Care',
+        dorm_title: '住宿生活全解析（讓家長完全安心）',
+        dorm_badge: '舍監 24 小時照護 · 護理師駐校',
+        dorm_photo1_kicker: 'Boarding Video · 住宿實景',
+        dorm_photo1_title: '秀岡學生宿舍與溫馨晚自習日常',
+        dorm_photo2_kicker: 'Campus Life · 學習日常',
+        dorm_photo2_title: 'IBDP 學生山林校園學習與生活紀實',
+        bus_title: '雙北交通車路線與發車查詢',
+        bus_official: '交通車系統',
+        bus_all: '全部路線 All Routes',
+        lunch_title: '每週營養午餐菜單',
+        lunch_dietitian: '營養師把關',
+        lunch_pos_btn: '前往午餐預選系統 (POS)',
+        sec4_badge: 'Rolling Admissions',
+        sec4_title: '滾動式招生簡章與線上說明會預約',
+        sec4_desc: '秀岡校區採直升為主、餘額對外招生的滾動式申請制。歡迎先預約入學說明會，深入了解課程與夢想支持獎學金。',
+        adm_guide_title: '分眾招生簡章與資格',
+        adm_g7: 'G7 新生入學',
+        adm_g10: 'G10 申請入學',
+        adm_transfer: '各年級轉學生',
+        adm_intl: '非台灣籍學生',
+        scholar_title: '夢想支持獎學金（Dream Support Scholarship）',
+        scholar_desc: '針對學業優異、具備特殊專長（數理、語文、藝術、體育）或具領導潛力之優秀新生，最高提供學雜費全額減免與海外研習補助。',
+        book_kicker: 'Online Registration',
+        book_title: '預約入學說明會',
+        book_sub: '線上即時完成預約，系統將立即產生專屬報到編號。',
+        form_div: '報考學部',
+        form_track: '目標班別',
+        form_date: '說明會場次',
+        form_parent: '家長姓名 *',
+        form_student: '學生姓名 *',
+        form_phone: '聯絡電話 *',
+        form_email: '電子信箱 *',
+        form_submit: '立即送出預約',
+        sec5_badge: 'Single Sign-On Hub',
+        sec5_title: '秀岡校內單一入口（Campus Portal）',
+        sec5_desc: '整合教學學習、生活服務與校園媒體，點擊各功能方塊即可直接開啟對應系統。',
+        portal_add_custom: '新增自訂網站連結',
+        portal_official_hub: '開啟官方 XGlinks 總入口',
+        pcat_all: '全部 (ALL)',
+        pcat_student: '學生系統 (Student Systems)',
+        pcat_campus: '校內專區 (Campus Services)',
+        pcat_info: '常用資訊 (Resources & Info)',
+        pcat_pub: '刊物與新生 (Publications & Freshman)',
+        reg_title: '新北市教育局法定公開專區：',
+        reg_family: '家庭教育專區',
+        reg_gender: '性別平等教育',
+        reg_bully: '反霸凌申訴專線與管道',
+        reg_eval: '校務評鑑資訊',
+        footer_desc: 'Kang Chiao International School — Xiugang Campus. 培育具國際競爭力的社會菁英，許孩子一個美麗的未來。',
+        footer_contact: '聯絡資訊 Contact',
+        footer_addr: '231049 新北市新店區華城路800號',
+        footer_legal: '資安與隱私權',
+        footer_privacy: '個資保護聲明 (Personal Data Protection)',
+      },
+      en: {
+        campus_active: 'Xiugang Campus (G7–G12)',
+        campus_xg: 'Xiugang Campus (G7–G12)',
+        campus_qs: 'Qingshan Campus (K–G6)',
+        campus_lk: 'Linkou Campus (K–G12)',
+        campus_hc: 'Hsinchu Campus (K–G9)',
+        campus_kh: 'Kang Hsuan Campus',
+        great_short: 'Global · Responsible · Enthusiastic · Adventurous · Thoughtful',
+        a11y_font: 'Font Size',
+        a11y_contrast: 'Contrast',
+        brand_title: 'KCIS — Xiugang Campus',
+        brand_sub: 'Kang Chiao International School · G7–G12',
+        nav_academics: 'Academics & IB/AP',
+        nav_signature: 'Signature & Houses',
+        nav_campus: 'Campus Map & Boarding',
+        nav_admissions: 'Admissions',
+        nav_portal: 'Campus Portal',
+        nav_search_btn: 'Parent Search...',
+        nav_book: 'Book Info Session',
+        hero_badge: 'Xindian Mountain Boarding Campus · Grades 7–12',
+        hero_h1_line1: 'Kang Chiao International School',
+        hero_h1_line2: 'Xiugang Campus (G7–G12) · 秀岡校區',
+        hero_tagline: 'Nurturing globally competitive elites and building a bright future — Kang Chiao Brings Me the World.',
+        search_hot: 'Popular:',
+        chip_dorm: 'Boarding',
+        chip_bus: 'School Bus',
+        chip_textbook: 'Textbooks',
+        chip_rules: 'School Rules',
+        chip_scholar: 'Scholarship',
+        cta_book: 'Book Info Session',
+        cta_portal: 'Campus Portal (SSO)',
+        cta_map: 'Interactive Campus Map',
+        hero_film_kicker: 'Campus Film · Aerial Tour',
+        hero_film_title: 'Xiugang Campus Film & Tour',
+        stats_kicker: 'Xiugang Highlights',
+        stats_title: 'Key Campus Advantages',
+        stat_grades: '6-Year Dual-Track Secondary',
+        stat_wasc: 'WASC Accredited School',
+        stat_test: 'Official Test Center & IB World',
+        stat_farm: 'Pastoral Eco-Campus & Dorms',
+        stat_loc: 'No. 800, Huacheng Rd., Xindian Dist., New Taipei (500m Elev.)',
+        sec1_badge: 'Academic Excellence',
+        sec1_title: 'Dual-Track System & International Curriculum',
+        sec1_desc: 'Clear comparison of our Bilingual and International Divisions, textbooks, daily schedule, school rules, and global university placements.',
+        track_matrix_title: 'Division Comparison (Bilingual vs. International)',
+        track_matrix_sub: 'G7–G12 Pathways · Direct Promotion System',
+        th_item: 'Criteria',
+        th_bilingual: 'Bilingual Division (中學部雙語班)',
+        th_intl: 'International Division (國際部留學班)',
+        intl_curr_title: 'International Curriculum Map (IB & US AP)',
+        accred_badge: 'Global Accreditation',
+        accred_title: 'WASC & Official Test Center',
+        accred_desc: 'Xiugang Campus is fully accredited by WASC and serves as an official on-campus testing center for AP, SAT, and ACT exams.',
+        cert_wasc: 'Accredited School',
+        cert_official: 'Official Test Center',
+        cert_official2: 'Official Test Center',
+        trs_title: 'Textbooks, Daily Schedule & School Rules',
+        trs_sub: 'Transparent overview of learning materials, daily structure, and campus expectations.',
+        tab_textbooks: 'Textbooks',
+        tab_schedule: 'Daily Schedule',
+        tab_rules: 'School Rules',
+        cc_kicker: 'College Counseling',
+        cc_title: 'Global & Domestic University Placements',
+        cc_btn_intl: 'Global Top Universities (US Top 30)',
+        cc_btn_dom: 'Taiwan Top Universities (NTU/NTHU/NYCU)',
+        sec2_badge: 'Brand Differentiation',
+        sec2_title: 'Signature Programs, Expeditions & Four Houses',
+        sec2_desc: 'Experiential learning through mountain and ocean expeditions, arts, and our vibrant House System.',
+        dream_title: 'Elite Dream-Building Expeditions (築夢康橋)',
+        matrix_title: 'Signature Curriculum Matrix',
+        house_kicker: 'House System',
+        house_title: 'Four Houses & Annual House Cup',
+        house_sub: 'Cross-grade camaraderie · Sports, Arts & Character Points',
+        sec3_badge: 'Mountain Campus & Care',
+        sec3_title: 'Mountain Campus Map & Boarding Life',
+        sec3_desc: 'Located 500m above sea level in Xindian with a 1.8-hectare pastoral farm, 24/7 boarding care, Taipei bus routes, and nutritionist-planned meals.',
+        map_title: 'Interactive Xiugang Campus Map (Click pins to explore)',
+        map_hint: '360° Virtual Tour Preview Available',
+        map_quick_select: 'Quick Jump Landmarks',
+        gallery_kicker: 'Real Campus Gallery',
+        gallery_title: 'Xiugang Real-Scene Gallery',
+        gallery_upload_btn: 'Upload Local Photo',
+        gcat_all: 'All',
+        gcat_facilities: 'Facilities',
+        gcat_boarding: 'Boarding & Life',
+        gcat_dream: 'Dream-Building',
+        dorm_kicker: '24/7 Boarding Care',
+        dorm_title: 'Comprehensive Boarding Life Guide',
+        dorm_badge: '24/7 Dorm Parents · On-Campus Nurse',
+        dorm_photo1_kicker: 'Boarding Video · Dormitory',
+        dorm_photo1_title: 'Xiugang Student Dormitory & Evening Study Life',
+        dorm_photo2_kicker: 'Campus Life · IBDP',
+        dorm_photo2_title: 'IBDP Student Daily Life on the Mountain Campus',
+        bus_title: 'Greater Taipei School Bus Route Finder',
+        bus_official: 'Official Bus Portal',
+        bus_all: 'All Routes',
+        lunch_title: 'Weekly Nutritionist Lunch Menu',
+        lunch_dietitian: 'Dietitian Approved',
+        lunch_pos_btn: 'Open Lunch Pre-order System (POS)',
+        sec4_badge: 'Rolling Admissions',
+        sec4_title: 'Rolling Admissions & Info Session Booking',
+        sec4_desc: 'Admissions operate on a rolling basis for available seats after internal promotion. Book an info session to learn more.',
+        adm_guide_title: 'Admissions Guide by Applicant Type',
+        adm_g7: 'G7 Freshman',
+        adm_g10: 'G10 Admission',
+        adm_transfer: 'Transfer Students',
+        adm_intl: 'Non-ROC Students',
+        scholar_title: 'Dream Support Scholarship',
+        scholar_desc: 'Awarded to outstanding applicants with academic excellence, STEM/arts/athletic talents, or leadership potential — up to full tuition waiver.',
+        book_kicker: 'Online Registration',
+        book_title: 'Book an Info Session',
+        book_sub: 'Instant online reservation with immediate confirmation code.',
+        form_div: 'Division',
+        form_track: 'Target Track',
+        form_date: 'Session Date',
+        form_parent: 'Parent Name *',
+        form_student: 'Student Name *',
+        form_phone: 'Phone *',
+        form_email: 'Email *',
+        form_submit: 'Confirm Booking',
+        sec5_badge: 'Single Sign-On Hub',
+        sec5_title: 'Xiugang Campus Portal (SSO)',
+        sec5_desc: 'Unified access to academic platforms, campus life services, and school media. Click any tile to launch the linked app.',
+        portal_add_custom: '+ Add Custom Link',
+        portal_official_hub: 'Open Official XGlinks Hub',
+        pcat_all: 'All (ALL)',
+        pcat_student: 'Student Systems',
+        pcat_campus: 'Campus Services',
+        pcat_info: 'Resources & Info',
+        pcat_pub: 'Publications & Freshman',
+        reg_title: 'New Taipei Education Bureau Statutory Disclosures:',
+        reg_family: 'Family Education',
+        reg_gender: 'Gender Equity',
+        reg_bully: 'Anti-Bullying Hotline & Report',
+        reg_eval: 'School Evaluation',
+        footer_desc: 'Kang Chiao International School — Xiugang Campus. Nurturing globally competitive elites and building a bright future.',
+        footer_contact: 'Contact Us',
+        footer_addr: 'No. 800, Huacheng Rd., Xindian Dist., New Taipei City 231049',
+        footer_legal: 'Security & Privacy',
+        footer_privacy: 'Personal Data Protection Statement',
+      },
+    };
+
+    // =========================================================================
+    // 2. STRUCTURED DATA (Bilingual)
+    // =========================================================================
+    const dualTrackData = [
+      {
+        label: { zh: '課程比例', en: 'Curriculum Ratio' },
+        bilingual: { zh: '國內部定課綱 60% ＋ 康橋英語與特色課程 40%', en: '60% Taiwan National Curriculum + 40% KCIS English & Signature Programs' },
+        intl: { zh: '全美式/IB 國際課程 85% ＋ 中文與文化課程 15%', en: '85% US / IB International Curriculum + 15% Chinese Language & Culture' },
+      },
+      {
+        label: { zh: '授課語言與師資', en: 'Language & Faculty' },
+        bilingual: { zh: '中師為主、外師教授分級英語與主題課（中/外師約 6:4）', en: 'Bilingual instruction; foreign faculty lead leveled English (60% Local / 40% Foreign)' },
+        intl: { zh: '全英語沉浸式授課（外師比例達 85% 以上）', en: 'Full English immersion (85%+ certified international faculty)' },
+      },
+      {
+        label: { zh: '直升與分流規則', en: 'Promotion Rules' },
+        bilingual: { zh: 'G9 依在校成績與會考表現優先直升秀岡高中雙語班，亦可申請轉入國際部', en: 'Priority promotion to G10 Bilingual High School; eligible to apply for International track' },
+        intl: { zh: 'G8/G9 達英語與學科門檻直升國際部高中，G11 可選擇 IBDP 或 AP 學程', en: 'Direct promotion to International High School; choose IBDP or AP Capstone in G11' },
+      },
+      {
+        label: { zh: '升學出路', en: 'College Pathways' },
+        bilingual: { zh: '國內頂尖大學（台清交成政、醫學系）及海外名校雙軌並行', en: 'Top Taiwan Universities (NTU, NTHU, NYCU, Medical) & Global Universities' },
+        intl: { zh: '100% 銜接美國 Top 30、英國 G5、加拿大與世界百大名校', en: '100% pathway to US Top 30, UK Russell Group, Canada & World Top 100' },
+      },
+    ];
+
+    const curriculumMapData = {
+      ib: {
+        zh: {
+          title: 'IB 國際文憑課程（MYP 中學專案 / DP 大學預科）',
+          desc: '培養具備批判思考、跨領域研究與國際情懷的終身學習者。',
+          stages: [
+            { badge: 'G7–G10 MYP', text: '八大學科領域結合社區服務（Service as Action）與 G10 個人專題（Personal Project）。' },
+            { badge: 'G11–G12 IBDP', text: '六大學科群選修（3 HL + 3 SL），搭配三大核心：TOK 知識論、EE 延伸論文、CAS 創意行動服務。' },
+          ],
+        },
+        en: {
+          title: 'International Baccalaureate (MYP / DP)',
+          desc: 'Developing inquiring, knowledgeable, and caring lifelong learners with global perspectives.',
+          stages: [
+            { badge: 'G7–G10 MYP', text: '8 subject groups integrated with Service as Action and the G10 Personal Project.' },
+            { badge: 'G11–G12 IBDP', text: '6 subject groups (3 HL + 3 SL) plus Core: Theory of Knowledge (TOK), Extended Essay (EE), and CAS.' },
+          ],
+        },
+      },
+      ap: {
+        zh: {
+          title: '美國高中課程與 AP / AP Capstone 文憑',
+          desc: '提供超過 25 門 AP 大學先修課程，彈性搭配學生志向，強化申請美國名校競爭力。',
+          stages: [
+            { badge: 'AP 25+ 科目', text: '涵蓋微積分 BC、物理 C、電腦科學、經濟、心理、藝術史等，校內即為官方考場。' },
+            { badge: 'AP Capstone', text: '修畢 AP Seminar 與 AP Research 加上 4 門 AP 通過，即可獲得 College Board 最高榮譽文憑。' },
+          ],
+        },
+        en: {
+          title: 'US High School & AP / AP Capstone Diploma',
+          desc: 'Over 25 AP courses offering deep specialization and college-level rigor for top US university admissions.',
+          stages: [
+            { badge: '25+ AP Courses', text: 'Includes Calculus BC, Physics C, CS, Economics, Psychology, Studio Art — tested right on campus.' },
+            { badge: 'AP Capstone', text: 'Complete AP Seminar, AP Research, and 4 additional AP exams to earn the prestigious AP Capstone Diploma.' },
+          ],
+        },
+      },
+    };
+
+    const trsData = {
+      textbooks: {
+        zh: [
+          { cat: '英語分級教材', items: '採用美國 Houghton Mifflin Harcourt (Journeys / Into Literature)、Oxford / Cambridge 分級讀本與原版小說。' },
+          { cat: 'IB / AP 原版教材', items: 'Oxford IB Diploma Programme 官方系列、Pearson & McGraw-Hill AP 專用大學先修教科書。' },
+          { cat: '中學部部定與自編', items: '國文、數學、自然採用審定版教材，並搭配康橋教師團隊自編素養導向講義與雙語科學讀本。' },
+          { cat: 'STEM 與創客教材', items: 'VEX Robotics、Arduino/Python 實作手冊、田園生態觀察日誌與跨領域專題研究指南。' },
+        ],
+        en: [
+          { cat: 'Leveled English', items: 'US HMH (Into Literature), Oxford & Cambridge leveled readers, and authentic literary novels.' },
+          { cat: 'IB / AP Official Texts', items: 'Oxford IB Diploma Programme series, Pearson & McGraw-Hill college-level AP textbooks.' },
+          { cat: 'Bilingual Core Texts', items: 'MOE-approved Chinese/Math/Science texts paired with KCIS custom inquiry-based bilingual handouts.' },
+          { cat: 'STEM & Maker', items: 'VEX Robotics, Arduino/Python lab manuals, Pastoral Ecology field journals, and research guides.' },
+        ],
+      },
+      schedule: {
+        zh: [
+          { time: '07:50 – 08:15', title: '晨間閱讀與導師時間', desc: '靜心閱讀中英文書籍，建立良好學習節奏。' },
+          { time: '08:20 – 15:50', title: '日間 8 節正式課程', desc: '分級跑班授課，融入泳課、才藝課與田園實作。' },
+          { time: '16:00 – 17:15', title: '多元社團與菁英培訓', desc: 'MUN、管弦樂團、體育校隊、創客與競賽培訓。' },
+          { time: '18:30 – 21:00', title: '住宿生晚自習與課輔', desc: '依年級分班自習，配置學科教師駐點解惑。' },
+        ],
+        en: [
+          { time: '07:50 – 08:15', title: 'Morning Reading & Advisory', desc: 'Quiet bilingual reading and homeroom check-in.' },
+          { time: '08:20 – 15:50', title: '8 Academic Periods', desc: 'Leveled classes including swimming, arts, and pastoral labs.' },
+          { time: '16:00 – 17:15', title: 'Clubs & Enrichment', desc: 'MUN, Orchestra, Varsity Sports, Maker Lab, and competitions.' },
+          { time: '18:30 – 21:00', title: 'Boarding Study Hall', desc: 'Supervised evening study with subject teachers on duty.' },
+        ],
+      },
+      rules: {
+        zh: [
+          { icon: 'fa-shirt', title: '服儀規範', desc: '週一至週五依規定穿著整齊制服或運動服，展現康橋學子朝氣與禮儀。' },
+          { icon: 'fa-mobile-screen-button', title: '3C 與手機管理', desc: '上課期間手機統一交由班級收納保管；筆電/平板僅限課堂學習使用。' },
+          { icon: 'fa-clock', title: '出缺勤與準時', desc: '重視守時品格，請假須由家長透過線上請假系統完成申請。' },
+          { icon: 'fa-scale-balanced', title: '學術誠信', desc: '嚴格遵守 IB/AP 學術誠信規範，禁止抄襲與不當使用 AI 代寫作業。' },
+          { icon: 'fa-bed', title: '宿舍門禁作息', desc: '晚間 22:30 熄燈就寢並統一管理電子設備，確保充足睡眠與安全。' },
+        ],
+        en: [
+          { icon: 'fa-shirt', title: 'Uniform & Dress Code', desc: 'Neat school uniform or PE attire required Mon–Fri to reflect KCIS pride.' },
+          { icon: 'fa-mobile-screen-button', title: '3C & Phone Policy', desc: 'Phones are collected during class hours; laptops/tablets are strictly for academic use.' },
+          { icon: 'fa-clock', title: 'Attendance & Punctuality', desc: 'Punctuality is core; all absences must be submitted by parents via Online Leave.' },
+          { icon: 'fa-scale-balanced', title: 'Academic Integrity', desc: 'Strict adherence to IB/AP honesty standards; zero tolerance for plagiarism.' },
+          { icon: 'fa-bed', title: 'Boarding Curfew', desc: 'Lights out at 22:30 with device check-in to guarantee healthy rest and safety.' },
+        ],
+      },
+    };
+
+    const ccData = {
+      intl: {
+        zh: {
+          stats: [
+            { num: '94%', label: '錄取美國 Top 100 / 世界百大' },
+            { num: '42%', label: '錄取 US News Top 30 名校' },
+            { num: '100%', label: '專屬升學輔導老師一對一規劃' },
+          ],
+          schools: ['Stanford University', 'Columbia University', 'Cornell University', 'UC Berkeley', 'UCLA', 'University of Oxford', 'Imperial College London', 'University of Toronto', 'NYU', 'CMU'],
+        },
+        en: {
+          stats: [
+            { num: '94%', label: 'Admitted to World / US Top 100' },
+            { num: '42%', label: 'Admitted to US News Top 30' },
+            { num: '100%', label: '1-on-1 College Counselor Guidance' },
+          ],
+          schools: ['Stanford University', 'Columbia University', 'Cornell University', 'UC Berkeley', 'UCLA', 'University of Oxford', 'Imperial College London', 'University of Toronto', 'NYU', 'CMU'],
+        },
+      },
+      dom: {
+        zh: {
+          stats: [
+            { num: '78%', label: '錄取國立大學與醫學相關科系' },
+            { num: '35+', label: '近年錄取台、清、交、成、政人次' },
+            { num: '100%', label: '學習歷程檔案與模擬面試輔導' },
+          ],
+          schools: ['國立臺灣大學 NTU', '國立清華大學 NTHU', '國立陽明交通大學 NYCU', '國立成功大學 NCKU', '國立政治大學 NCCU', '臺北醫學大學 TMU', '長庚大學醫學系'],
+        },
+        en: {
+          stats: [
+            { num: '78%', label: 'Admitted to National / Medical Univ.' },
+            { num: '35+', label: 'Recent NTU/NTHU/NYCU/NCKU/NCCU Offers' },
+            { num: '100%', label: 'Portfolio & Interview Coaching' },
+          ],
+          schools: ['National Taiwan Univ. (NTU)', 'National Tsing Hua Univ. (NTHU)', 'NYCU', 'National Cheng Kung Univ. (NCKU)', 'National Chengchi Univ. (NCCU)', 'Taipei Medical Univ.'],
+        },
+      },
+    };
+
+    const dreamData = [
+      {
+        grade: 'G8',
+        icon: 'fa-mountain',
+        color: 'from-kcisNavyDeep to-kcisNavy',
+        img: 'https://i.ytimg.com/vi/gvidHtZVHHc/hqdefault.jpg',
+        videoId: 'gvidHtZVHHc',
+        title: { zh: '圓夢合歡群峰', en: 'G8 Hehuanshan Summit' },
+        desc: { zh: '挑戰海拔 3,400 公尺台灣百岳，歷經數月體能訓練與山野教育，學會互助與堅持。', en: 'Conquering 3,400m alpine peaks after months of endurance training and wilderness education.' },
+      },
+      {
+        grade: 'G9',
+        icon: 'fa-person-swimming',
+        color: 'from-kcisCrimsonDeep to-kcisCrimson',
+        img: 'https://i.ytimg.com/vi/Q7lNn_dp9OQ/hqdefault.jpg',
+        videoId: 'Q7lNn_dp9OQ',
+        title: { zh: '圓夢日月潭', en: 'G9 Sun Moon Lake Swim' },
+        desc: { zh: '完成 1,000 至 3,000 公尺長泳挑戰，驗證康橋九年一貫溫水泳池的扎實水訓成果。', en: 'Completing the iconic Sun Moon Lake open-water swim, showcasing years of swimming mastery.' },
+      },
+      {
+        grade: 'G10',
+        icon: 'fa-bicycle',
+        color: 'from-amber-700 to-kcisGold',
+        img: 'https://i.ytimg.com/vi/Q0DLTc5ivmg/hqdefault.jpg',
+        videoId: 'Q0DLTc5ivmg',
+        title: { zh: '壯遊台灣單車環臺', en: 'G10 Taiwan Cycling Expedition' },
+        desc: { zh: '12 天近 950 公里成年禮，用雙腳深入認識台灣土地、文化與團隊榮譽感。', en: 'A 12-day, 950km coming-of-age cycling journey across Taiwan fostering grit and unity.' },
+      },
+    ];
+
+    const signatureMatrix = [
+      { icon: 'fa-language', zh: ['英文分級教學', '依程度分組小班制，全面提升聽說讀寫與學術簡報力。'], en: ['Leveled English', 'Small ability-grouped classes building academic fluency.'] },
+      { icon: 'fa-water-ladder', zh: ['溫水泳池課程', '全年恆溫泳池，結合救生安全與長泳耐力分級認證。'], en: ['Heated-Pool Swimming', 'Year-round heated pool with tiered endurance certification.'] },
+      { icon: 'fa-music', zh: ['一人一才藝', '個人琴室與管弦樂團，涵養美感與舞台自信。'], en: ['One-Talent-Per-Student', 'Individual piano rooms and orchestras cultivating artistry.'] },
+      { icon: 'fa-globe', zh: ['第二外語選修', '開設日、法、西、德語，拓展多元文化視野。'], en: ['Second Foreign Language', 'Japanese, French, Spanish, and German electives.'] },
+      { icon: 'fa-robot', zh: ['創客與跨領域實作', '3D 列印、機器人與專題研究，動手解決真實問題。'], en: ['Maker & STEM Projects', '3D printing, robotics, and interdisciplinary problem-solving.'] },
+      { icon: 'fa-landmark', zh: ['Kang Chiao MUN', '模擬聯合國會議，鍛鍊國際議題思辨與外交談判。'], en: ['Kang Chiao MUN', 'Model United Nations honing diplomacy and global debate.'] },
+    ];
+
+    const housesData = [
+      { name: { zh: '智者家族 (Griffin)', en: 'House of Griffin' }, motto: { zh: '智慧與遠見', en: 'Wisdom & Vision' }, color: '#183868', points: 920 },
+    // 18 Official Portal Tiles referencing XGlinks.html + User Screenshot
+    const portalCatLabels = {
+      student: { zh: '學生系統', en: 'Student' },
+      campus: { zh: '校內專區', en: 'Campus' },
+      info: { zh: '常用資訊', en: 'Resources' },
+      pub: { zh: '刊物與新生', en: 'Pub & Fresh' },
+    };
+
+    const portalApps = [
+      {
+        id: 'stu-passport', cat: 'student', icon: 'fa-user-shield', color: 'text-sky-400',
+        url: 'https://passport.kcis.ntpc.edu.tw',
+        zh: '學生系統 / Passport SSO', en: 'Stu System (Passport SSO)',
+        descZh: '電子簽單、學生個人資料與單一登入入口', descEn: 'E-forms, student profile & single sign-on',
+        kw: '學生系統 passport sso 電子簽單 住宿申請 stu system'
+      },
+      {
+        id: 'ischool', cat: 'student', icon: 'fa-school-flag', color: 'text-blue-400',
+        url: 'https://1campus.net/intl?lang=zh-TW',
+        zh: 'iSchool 國高中校務系統', en: 'iSchool Academic System',
+        descZh: '學期成績、缺曠課紀錄與獎懲查詢', descEn: 'Grades, attendance records & merit inquiries',
+        kw: 'ischool 1campus 校務系統 成績 缺曠課 獎勵'
+      },
+      {
+        id: 'managebac', cat: 'student', icon: 'fa-compass-drafting', color: 'text-amber-400',
+        url: 'https://kcis.managebac.com/login',
+        zh: 'ManageBac', en: 'ManageBac (IB Platform)',
+        descZh: 'IB MYP / DP 課程、作業與評量管理平台', descEn: 'IB MYP/DP curriculum, assignments & grading',
+        kw: 'managebac ib myp dp 作業 評量'
+      },
+      {
+        id: 'online-leave', cat: 'student', icon: 'fa-calendar-xmark', color: 'text-emerald-400',
+        url: 'https://volunteer.kcis.ntpc.edu.tw/KCTLS_STD/Home.aspx?ASParam=S0JRZDQlM2VuJTA1ZXVyJTFmJTAzJTE1S0JRZi4wbiVlNyVhNiU4ZiVlNSViMyViNWclMjZHQ1JLRUslNWUrbjIlM2MlMjcuNEklMDAlMDIlMGQlMDclMTYlMWF4dSUyNiUzYzEzJTI2WiU1ZSU1ZSUwNUFBSGclMjYrKiUyNigzJTE1QkdNUkFENQ=',
+        zh: '線上請假', en: 'Online Leave',
+        descZh: '家長與學生線上請假申請與假單審核查詢', descEn: 'Online student leave application & approval tracking',
+        kw: '請假 線上請假 leave absence kctls 假單'
+      },
+      {
+        id: 'online-print', cat: 'student', icon: 'fa-print', color: 'text-fuchsia-400',
+        url: 'https://www.kcis.ntpc.edu.tw/_XiugangCampus/zh/print.html',
+        zh: '學生線上列印系統', en: 'Online Printing',
+        descZh: '雲端上傳作業報告、校內事務機快速取件', descEn: 'Cloud document upload & campus printer pickup',
+        kw: '列印 線上列印 print printing 事務機'
+      },
+      {
+        id: 'kcis-mail', cat: 'student', icon: 'fa-envelope-open-text', color: 'text-rose-400',
+        url: 'https://mail.google.com/',
+        zh: '校園信箱 / Google Mail', en: 'KCIS Google Mail',
+        descZh: '康橋師生專屬 Gmail 與 Google Workspace 服務', descEn: 'Official KCIS Gmail & Google Workspace',
+        kw: '信箱 gmail mail 郵件 google'
+      },
+      {
+        id: 'school-bus', cat: 'campus', icon: 'fa-bus-simple', color: 'text-yellow-400',
+        url: 'https://volunteer.kcis.ntpc.edu.tw/KCTLS_STD/SD06.aspx?ASParam=',
+        zh: '交通車專區', en: 'School Bus Routes',
+        descZh: '雙北各線校車停靠站、發車時刻與異動申請', descEn: 'Greater Taipei bus stops, schedules & changes',
+        kw: '交通車 校車 路線 發車 school bus'
+      },
+// ... existing code ... -->
